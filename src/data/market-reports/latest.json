@@ -1,50 +1,30 @@
 {
-  "id": "2026-11-22",
-  "weekStart": "2026-11-16",
-  "weekEnd": "2026-11-22",
-  "title": "원피스카드 주간 시세 리포트 (11월 16일~11월 22일)",
-  "krwPerJpy": 8.443,
+  "id": "2026-11-29",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "title": "원피스카드 주간 시세 리포트 (11월 23일~11월 29일)",
+  "krwPerJpy": 8.3671,
   "kpis": [
     {
       "key": "psa10",
       "label": "PSA10 거래",
-      "value": "1,758건",
-      "change": -15.8
+      "value": "1,834건",
+      "change": 5.8
     },
     {
       "key": "a",
       "label": "Single 거래",
-      "value": "1,121건",
-      "change": 38.9
+      "value": "1,553건",
+      "change": 51.8
     },
     {
       "key": "value",
       "label": "총 거래액",
-      "value": "₩8.0억",
-      "change": -19.9
+      "value": "₩8.3억",
+      "change": 8.9
     }
   ],
   "gainers": [
-    {
-      "label": "몽키 D. 루피 EB02-061 (패러렐)",
-      "code": "EB02-061",
-      "cardId": "JP::EB02-061_p1",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250122090034-11.webp?size=m",
-      "apparelId": 503506,
-      "price": 14349,
-      "change": 56.6
-    },
-    {
-      "label": "DON!! Card : Jinbe OPCD-113",
-      "code": "OPCD-113",
-      "cardId": "",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-01-27-011-of.webp?size=m",
-      "apparelId": 755887,
-      "price": 4733,
-      "change": 18.1
-    },
     {
       "label": "니코 로빈 EB03-054 (프로모)",
       "code": "EB03-054",
@@ -52,40 +32,60 @@
       "locale": "JP",
       "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/5359b58b-4ebf-42d6-9f50-eb3dd8a784b3.webp?size=m",
       "apparelId": 854164,
-      "price": 10837,
-      "change": 15.5
+      "price": 13293,
+      "change": 35.9
+    },
+    {
+      "label": "DON!! Card : Nico Robin Super Parallel OPCD-097 (패러렐)",
+      "code": "OPCD-097",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-10-23-don-02-yu.webp?size=m",
+      "apparelId": 715016,
+      "price": 13327,
+      "change": 31.6
+    },
+    {
+      "label": "몽키 D. 루피 P-041",
+      "code": "P-041",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260128020050-0.webp?size=m",
+      "apparelId": 129619,
+      "price": 7500,
+      "change": 13.6
     }
   ],
   "losers": [
     {
-      "label": "Monkey.D.Luffy P-154 (프로모)",
-      "code": "P-154",
+      "label": "몽키 D. 루피 ST01-012",
+      "code": "ST01-012",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/45353938-3883-4d67-9493-01cf4504483b.webp?size=m",
-      "apparelId": 860466,
-      "price": 11435,
-      "change": -34.3
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240717073504-0.webp?size=m",
+      "apparelId": 161040,
+      "price": 6966,
+      "change": -26.8
     },
     {
-      "label": "토니토니 쵸파 EB02-003 (프로모)",
-      "code": "EB02-003",
-      "cardId": "",
+      "label": "몽키 D. 루피 EB02-061",
+      "code": "EB02-061",
+      "cardId": "JP::EB02-061",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0501-EB02-003-ot.webp?size=m",
-      "apparelId": 816214,
-      "price": 3992,
-      "change": -25.6
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250122090034-10.webp?size=m",
+      "apparelId": 503450,
+      "price": 3614,
+      "change": -24
     },
     {
-      "label": "Kaido OP17-062 (패러렐)",
-      "code": "OP17-062",
+      "label": "루피타로 ST18-005",
+      "code": "ST18-005",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/2810a622-6731-4a16-8a24-348df874c4e3.webp?size=m",
-      "apparelId": 871051,
-      "price": 32467,
-      "change": -25.5
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250301020331-18.webp?size=m",
+      "apparelId": 520558,
+      "price": 37310,
+      "change": -23.3
     }
   ]
 }
