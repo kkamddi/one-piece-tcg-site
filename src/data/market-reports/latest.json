@@ -1,91 +1,91 @@
 {
-  "id": "2026-11-29",
-  "weekStart": "2026-11-23",
-  "weekEnd": "2026-11-29",
-  "title": "원피스카드 주간 시세 리포트 (11월 23일~11월 29일)",
-  "krwPerJpy": 8.3671,
+  "id": "2026-12-06",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-06",
+  "title": "원피스카드 주간 시세 리포트 (11월 30일~12월 6일)",
+  "krwPerJpy": 8.1953,
   "kpis": [
     {
       "key": "psa10",
       "label": "PSA10 거래",
-      "value": "1,834건",
-      "change": 5.8
+      "value": "3,293건",
+      "change": 81.7
     },
     {
       "key": "a",
       "label": "Single 거래",
-      "value": "1,553건",
-      "change": 51.8
+      "value": "937건",
+      "change": -33.1
     },
     {
       "key": "value",
       "label": "총 거래액",
-      "value": "₩8.3억",
-      "change": 8.9
+      "value": "₩13.2억",
+      "change": 73.3
     }
   ],
   "gainers": [
     {
-      "label": "니코 로빈 EB03-054 (프로모)",
-      "code": "EB03-054",
-      "cardId": "",
+      "label": "몽키 D. 루피 P-033",
+      "code": "P-033",
+      "cardId": "JP::P-033",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/5359b58b-4ebf-42d6-9f50-eb3dd8a784b3.webp?size=m",
-      "apparelId": 854164,
-      "price": 13293,
-      "change": 35.9
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20230124031016-0.webp?size=m",
+      "apparelId": 108050,
+      "price": 22336,
+      "change": 27.7
     },
     {
-      "label": "DON!! Card : Nico Robin Super Parallel OPCD-097 (패러렐)",
-      "code": "OPCD-097",
+      "label": "나미 OP01-016",
+      "code": "OP01-016",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-10-23-don-02-yu.webp?size=m",
-      "apparelId": 715016,
-      "price": 13327,
-      "change": 31.6
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240414053304-0.webp?size=m",
+      "apparelId": 129616,
+      "price": 14248,
+      "change": 26.1
     },
     {
-      "label": "몽키 D. 루피 P-041",
-      "code": "P-041",
+      "label": "토니토니 쵸파 EB02-003 (프로모)",
+      "code": "EB02-003",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260128020050-0.webp?size=m",
-      "apparelId": 129619,
-      "price": 7500,
-      "change": 13.6
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0501-EB02-003-ot.webp?size=m",
+      "apparelId": 816214,
+      "price": 4645,
+      "change": 23.5
     }
   ],
   "losers": [
     {
-      "label": "몽키 D. 루피 ST01-012",
-      "code": "ST01-012",
+      "label": "보아 행콕 ST17-004",
+      "code": "ST17-004",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240717073504-0.webp?size=m",
-      "apparelId": 161040,
-      "price": 6966,
-      "change": -26.8
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-10-05-ST17-004SPC-of.webp?size=m",
+      "apparelId": 911931,
+      "price": 101488,
+      "change": -31.9
     },
     {
-      "label": "몽키 D. 루피 EB02-061",
-      "code": "EB02-061",
-      "cardId": "JP::EB02-061",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250122090034-10.webp?size=m",
-      "apparelId": 503450,
-      "price": 3614,
-      "change": -24
-    },
-    {
-      "label": "루피타로 ST18-005",
-      "code": "ST18-005",
+      "label": "Monkey.D.Luffy P-106 (프로모)",
+      "code": "P-106",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250301020331-18.webp?size=m",
-      "apparelId": 520558,
-      "price": 37310,
-      "change": -23.3
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-12-04-007-of.webp?size=m",
+      "apparelId": 735753,
+      "price": 4357,
+      "change": -23.1
+    },
+    {
+      "label": "몽키 D. 루피 EB04-061",
+      "code": "EB04-061",
+      "cardId": "JP::EB04-061",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260130070837-0.webp?size=m",
+      "apparelId": 755033,
+      "price": 3719,
+      "change": -22.1
     }
   ]
 }
