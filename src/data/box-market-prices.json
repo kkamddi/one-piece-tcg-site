@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:10:39.411Z",
+  "updatedAt": "2026-12-12T14:50:12.530Z",
   "items": {
     "93992": {
       "minPrice": 6,
@@ -13,7 +13,7 @@
       "minPrice": 53,
       "minPriceFormat": "US $53",
       "priceCurrency": "USD",
-      "listingCount": 383,
+      "listingCount": 384,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/a2527a36-f717-4f72-8caa-667fbc9529af.webp?size=s",
       "releaseDate": "2022-07-23"
     },
@@ -21,7 +21,7 @@
       "minPrice": 189,
       "minPriceFormat": "US $189",
       "priceCurrency": "USD",
-      "listingCount": 49,
+      "listingCount": 48,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/f3b600c7-2df8-4173-911d-ffc2fc0bb4bb.webp?size=s",
       "releaseDate": "2022-07-22"
     },
@@ -29,7 +29,7 @@
       "minPrice": 109,
       "minPriceFormat": "US $109",
       "priceCurrency": "USD",
-      "listingCount": 31,
+      "listingCount": 32,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/90ad7e8b-830e-4621-9b5d-160c34570eb9.webp?size=s",
       "releaseDate": "2022-11-04"
     },
@@ -45,15 +45,15 @@
       "minPrice": 87,
       "minPriceFormat": "US $87",
       "priceCurrency": "USD",
-      "listingCount": 20,
+      "listingCount": 21,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/a3a3d589-0753-4ecf-ac53-f9c0dec90c97.webp?size=s",
       "releaseDate": "2023-05-27"
     },
     "136035": {
-      "minPrice": 279,
-      "minPriceFormat": "US $279",
+      "minPrice": 273,
+      "minPriceFormat": "US $273",
       "priceCurrency": "USD",
-      "listingCount": 79,
+      "listingCount": 80,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/3b8d6f68-e859-4bc8-87fb-83682017543b.webp?size=s",
       "releaseDate": "2023-08-09"
     },
@@ -66,10 +66,10 @@
       "releaseDate": "2023-11-25"
     },
     "151822": {
-      "minPrice": 53,
-      "minPriceFormat": "US $53",
+      "minPrice": 50,
+      "minPriceFormat": "US $50",
       "priceCurrency": "USD",
-      "listingCount": 62,
+      "listingCount": 63,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/1d27b270-a5a9-430e-af2c-0f0e2c22d76e.webp?size=s",
       "releaseDate": "2023-06-16"
     },
@@ -77,7 +77,7 @@
       "minPrice": 161,
       "minPriceFormat": "US $161",
       "priceCurrency": "USD",
-      "listingCount": 46,
+      "listingCount": 45,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/bc3bd0fc-87df-4ed7-94f8-a17e4ea3b738.webp?size=s",
       "releaseDate": ""
     },
@@ -117,7 +117,7 @@
       "minPrice": 115,
       "minPriceFormat": "US $115",
       "priceCurrency": "USD",
-      "listingCount": 63,
+      "listingCount": 64,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/a32487ba-062f-4b8a-815a-d8ebe453aed7.webp?size=s",
       "releaseDate": "2024-07-27"
     },
@@ -130,10 +130,10 @@
       "releaseDate": "2024-08-31"
     },
     "315877": {
-      "minPrice": 38,
-      "minPriceFormat": "US $38",
+      "minPrice": 40,
+      "minPriceFormat": "US $40",
       "priceCurrency": "USD",
-      "listingCount": 108,
+      "listingCount": 107,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/e41b7050-1d15-4f4c-a055-21f964d2779f.webp?size=s",
       "releaseDate": "2024-08-10"
     },
@@ -146,16 +146,16 @@
       "releaseDate": "2024-11-30"
     },
     "407696": {
-      "minPrice": 171,
-      "minPriceFormat": "US $171",
+      "minPrice": 174,
+      "minPriceFormat": "US $174",
       "priceCurrency": "USD",
-      "listingCount": 44,
+      "listingCount": 43,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/f66fe646-1ae7-4bf0-8018-6ecbce677795.webp?size=s",
       "releaseDate": "2025-01-25"
     },
     "498158": {
-      "minPrice": 167,
-      "minPriceFormat": "US $167",
+      "minPrice": 164,
+      "minPriceFormat": "US $164",
       "priceCurrency": "USD",
       "listingCount": 39,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/e8e3aea2-824f-4a46-9137-267f5ef2f0eb.webp?size=s",
@@ -173,15 +173,15 @@
       "minPrice": 62,
       "minPriceFormat": "US $62",
       "priceCurrency": "USD",
-      "listingCount": 71,
+      "listingCount": 74,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/36196953-2b96-4e88-8bc3-8fbb54c94b60.webp?size=s",
       "releaseDate": "2025-07-26"
     },
     "548909": {
-      "minPrice": 105,
-      "minPriceFormat": "US $105",
+      "minPrice": 106,
+      "minPriceFormat": "US $106",
       "priceCurrency": "USD",
-      "listingCount": 251,
+      "listingCount": 246,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/9b92497a-a7d1-4027-80f6-93efad7eebdc.webp?size=s",
       "releaseDate": "2025-08-23"
     },
@@ -189,7 +189,7 @@
       "minPrice": 571,
       "minPriceFormat": "US $571",
       "priceCurrency": "USD",
-      "listingCount": 33,
+      "listingCount": 32,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/baca5b8c-0f99-4a6e-8b00-4d8aca9f5388.webp?size=s",
       "releaseDate": "2025-09-01"
     },
@@ -218,10 +218,10 @@
       "releaseDate": "2025-08-09"
     },
     "691521": {
-      "minPrice": 68,
-      "minPriceFormat": "US $68",
+      "minPrice": 70,
+      "minPriceFormat": "US $70",
       "priceCurrency": "USD",
-      "listingCount": 129,
+      "listingCount": 125,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/a4b51140-9dac-4ef8-a0f9-47dae8c0e41a.webp?size=s",
       "releaseDate": "2025-10-25"
     },
@@ -234,18 +234,18 @@
       "releaseDate": "2025-10-29"
     },
     "725356": {
-      "minPrice": 53,
-      "minPriceFormat": "US $53",
+      "minPrice": 52,
+      "minPriceFormat": "US $52",
       "priceCurrency": "USD",
       "listingCount": 119,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/ad98e7cd-0028-4261-a22f-9c054c55fdfa.webp?size=s",
       "releaseDate": "2025-11-22"
     },
     "730900": {
-      "minPrice": 22,
-      "minPriceFormat": "US $22",
+      "minPrice": 20,
+      "minPriceFormat": "US $20",
       "priceCurrency": "USD",
-      "listingCount": 360,
+      "listingCount": 361,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/1be789fe-5887-4dea-9f1d-6272caa64dd9.webp?size=s",
       "releaseDate": "2025-12-05"
     },
@@ -253,7 +253,7 @@
       "minPrice": 14,
       "minPriceFormat": "US $14",
       "priceCurrency": "USD",
-      "listingCount": 401,
+      "listingCount": 403,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/4fd34c7e-1241-404f-b0c1-60eea5c39b3e.webp?size=s",
       "releaseDate": ""
     },
@@ -261,13 +261,13 @@
       "minPrice": 73,
       "minPriceFormat": "US $73",
       "priceCurrency": "USD",
-      "listingCount": 83,
+      "listingCount": 82,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/7b8afbf6-b2f4-4a6b-a7f8-da83d318a039.webp?size=s",
       "releaseDate": "2026-01-31"
     },
     "755874": {
-      "minPrice": 127,
-      "minPriceFormat": "US $127",
+      "minPrice": 123,
+      "minPriceFormat": "US $123",
       "priceCurrency": "USD",
       "listingCount": 99,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/0d4106a5-5fec-4fb7-99c2-3955e829bd40.webp?size=s",
@@ -293,7 +293,7 @@
       "minPrice": 47,
       "minPriceFormat": "US $47",
       "priceCurrency": "USD",
-      "listingCount": 285,
+      "listingCount": 282,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/ce510978-f1a0-41d2-ae19-2e10ea9444d3.webp?size=s",
       "releaseDate": "2026-05-30"
     },
@@ -301,7 +301,7 @@
       "minPrice": 14,
       "minPriceFormat": "US $14",
       "priceCurrency": "USD",
-      "listingCount": 192,
+      "listingCount": 189,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/03f2ccbb-4a06-4cc2-a2fc-06651dfdba48.webp?size=s",
       "releaseDate": "2026-10-10"
     },
@@ -309,7 +309,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 207,
+      "listingCount": 206,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/b4057c88-772e-4769-8186-9e8c52b8cdcb.webp?size=s",
       "releaseDate": "2026-07-11"
     },
@@ -357,7 +357,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 483,
+      "listingCount": 487,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/0716f23b-9ac3-41cd-a629-29313ae11561.webp?size=s",
       "releaseDate": "2026-07-18"
     },
@@ -365,7 +365,7 @@
       "minPrice": 9,
       "minPriceFormat": "US $9",
       "priceCurrency": "USD",
-      "listingCount": 302,
+      "listingCount": 308,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/661f7923-cd5a-4b32-ac4a-c6e31effde55.webp?size=s",
       "releaseDate": "2026-08-20"
     },
@@ -386,10 +386,10 @@
       "releaseDate": "2026-08-22"
     },
     "871080": {
-      "minPrice": 9,
-      "minPriceFormat": "US $9",
+      "minPrice": 7,
+      "minPriceFormat": "US $7",
       "priceCurrency": "USD",
-      "listingCount": 28,
+      "listingCount": 29,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/e9711ac2-5da9-4c9c-b189-6c2e77e8641c.webp?size=s",
       "releaseDate": "2026-08-22"
     },
@@ -413,7 +413,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 284,
+      "listingCount": 283,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/cd3cc5df-665a-4d2a-bff4-115a7cb1b727.webp?size=s",
       "releaseDate": "2026-08-22"
     },
@@ -429,7 +429,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 38,
+      "listingCount": 39,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/900f5869-8f5a-4acf-adc1-2e43fdca3348.webp?size=s",
       "releaseDate": "2026-08-22"
     },
@@ -485,15 +485,15 @@
       "minPrice": 226,
       "minPriceFormat": "US $226",
       "priceCurrency": "USD",
-      "listingCount": 74,
+      "listingCount": 70,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/aea445c4-c131-4ae3-be79-fe5652764882.webp?size=s",
       "releaseDate": "2026-09-01"
     },
     "887708": {
-      "minPrice": 11,
-      "minPriceFormat": "US $11",
+      "minPrice": 6,
+      "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 4,
+      "listingCount": 5,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/fd709c30-14fe-44a1-a6b6-6782bf28731a.webp?size=s",
       "releaseDate": "2026-10-01"
     },
@@ -501,7 +501,7 @@
       "minPrice": 55,
       "minPriceFormat": "US $55",
       "priceCurrency": "USD",
-      "listingCount": 32,
+      "listingCount": 30,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/c436762f-0bda-4ade-b9b2-18309d412e00.webp?size=s",
       "releaseDate": "2026-09-04"
     },
@@ -509,7 +509,7 @@
       "minPrice": 16,
       "minPriceFormat": "US $16",
       "priceCurrency": "USD",
-      "listingCount": 27,
+      "listingCount": 28,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/c66b1a33-17a7-4dc9-91f6-815d6e6ba9e1.webp?size=s",
       "releaseDate": "2026-10-03"
     },
@@ -578,10 +578,10 @@
       "releaseDate": "2026-10-24"
     },
     "910479": {
-      "minPrice": 56,
-      "minPriceFormat": "US $56",
+      "minPrice": 55,
+      "minPriceFormat": "US $55",
       "priceCurrency": "USD",
-      "listingCount": 229,
+      "listingCount": 233,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/97dfdf78-aeaa-40fe-a612-60a74cdb2031.webp?size=s",
       "releaseDate": "2026-10-31"
     },
@@ -605,7 +605,7 @@
       "minPrice": 40,
       "minPriceFormat": "US $40",
       "priceCurrency": "USD",
-      "listingCount": 21,
+      "listingCount": 20,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/7bc44052-45f0-4342-a5ee-ee025f6731f1.webp?size=s",
       "releaseDate": "2026-10-31"
     },
@@ -613,7 +613,7 @@
       "minPrice": 267,
       "minPriceFormat": "US $267",
       "priceCurrency": "USD",
-      "listingCount": 22,
+      "listingCount": 21,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/c657d34c-0616-4f57-a983-1720498db8cf.webp?size=s",
       "releaseDate": "2026-10-31"
     },
@@ -621,7 +621,7 @@
       "minPrice": 98,
       "minPriceFormat": "US $98",
       "priceCurrency": "USD",
-      "listingCount": 126,
+      "listingCount": 124,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/6064c65e-633e-478c-be80-30427eaa5fdd.webp?size=s",
       "releaseDate": "2026-10-31"
     },
@@ -634,10 +634,10 @@
       "releaseDate": "2026-11-01"
     },
     "924232": {
-      "minPrice": 41,
-      "minPriceFormat": "US $41",
+      "minPrice": 40,
+      "minPriceFormat": "US $40",
       "priceCurrency": "USD",
-      "listingCount": 466,
+      "listingCount": 487,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/9498bc42-d554-4faf-9fc6-133b6c32d623.webp?size=s",
       "releaseDate": "2026-11-21"
     },
@@ -661,7 +661,7 @@
       "minPrice": 9,
       "minPriceFormat": "US $9",
       "priceCurrency": "USD",
-      "listingCount": 42,
+      "listingCount": 41,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/6b740cff-04c3-48a9-993f-5c682d1e853b.webp?size=s",
       "releaseDate": "2026-10-31"
     },
@@ -677,7 +677,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 31,
+      "listingCount": 30,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/eb6c111f-ddf9-4963-9292-c6464319f198.webp?size=s",
       "releaseDate": "2026-10-31"
     },
@@ -685,7 +685,7 @@
       "minPrice": 33,
       "minPriceFormat": "US $33",
       "priceCurrency": "USD",
-      "listingCount": 188,
+      "listingCount": 193,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/a44ca6b4-0f2f-4efb-ad64-34066de122da.webp?size=s",
       "releaseDate": "2026-11-24"
     },
@@ -701,7 +701,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 59,
+      "listingCount": 60,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/760f026c-9d18-4457-a7e0-bcc30e906f0f.webp?size=s",
       "releaseDate": "2026-11-21"
     },
@@ -709,7 +709,7 @@
       "minPrice": 6,
       "minPriceFormat": "US $6",
       "priceCurrency": "USD",
-      "listingCount": 22,
+      "listingCount": 23,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/169f30ac-01aa-40fc-9e6a-60db94eef668.webp?size=s",
       "releaseDate": "2026-11-21"
     },
@@ -730,10 +730,10 @@
       "releaseDate": "2026-12-01"
     },
     "954711": {
-      "minPrice": 0,
-      "minPriceFormat": "",
+      "minPrice": 199,
+      "minPriceFormat": "US $199",
       "priceCurrency": "USD",
-      "listingCount": 0,
+      "listingCount": 1,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-4eh-A-S-015-of.webp?size=s",
       "releaseDate": "2026-12-01"
     },
@@ -762,10 +762,10 @@
       "releaseDate": "2026-12-19"
     },
     "954820": {
-      "minPrice": 31,
-      "minPriceFormat": "US $31",
+      "minPrice": 29,
+      "minPriceFormat": "US $29",
       "priceCurrency": "USD",
-      "listingCount": 22,
+      "listingCount": 24,
       "previewImageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-PCC-2-1.webp?size=s",
       "releaseDate": "2026-12-11"
     },
