@@ -1,91 +1,91 @@
 {
-  "id": "2026-12-06",
-  "weekStart": "2026-11-30",
-  "weekEnd": "2026-12-06",
-  "title": "원피스카드 주간 시세 리포트 (11월 30일~12월 6일)",
-  "krwPerJpy": 8.1953,
+  "id": "2026-12-13",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
+  "title": "원피스카드 주간 시세 리포트 (12월 7일~12월 13일)",
+  "krwPerJpy": 8.1881,
   "kpis": [
     {
       "key": "psa10",
       "label": "PSA10 거래",
-      "value": "3,293건",
-      "change": 81.7
+      "value": "2,796건",
+      "change": -13.7
     },
     {
       "key": "a",
       "label": "Single 거래",
-      "value": "937건",
-      "change": -33.1
+      "value": "857건",
+      "change": 2.1
     },
     {
       "key": "value",
       "label": "총 거래액",
-      "value": "₩13.2억",
-      "change": 73.3
+      "value": "₩11.0억",
+      "change": -13
     }
   ],
   "gainers": [
     {
-      "label": "몽키 D. 루피 P-033",
-      "code": "P-033",
-      "cardId": "JP::P-033",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20230124031016-0.webp?size=m",
-      "apparelId": 108050,
-      "price": 22336,
-      "change": 27.7
-    },
-    {
-      "label": "나미 OP01-016",
-      "code": "OP01-016",
+      "label": "몽키 D. 루피 ST01-001",
+      "code": "ST01-001",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240414053304-0.webp?size=m",
-      "apparelId": 129616,
-      "price": 14248,
-      "change": 26.1
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20230405040352-0.webp?size=m",
+      "apparelId": 119360,
+      "price": 6277,
+      "change": 33.4
     },
     {
-      "label": "토니토니 쵸파 EB02-003 (프로모)",
-      "code": "EB02-003",
+      "label": "몽키 D. 루피 ST01-012",
+      "code": "ST01-012",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0501-EB02-003-ot.webp?size=m",
-      "apparelId": 816214,
-      "price": 4645,
-      "change": 23.5
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20230829094840-0.webp?size=m",
+      "apparelId": 135440,
+      "price": 12050,
+      "change": 20.7
+    },
+    {
+      "label": "나미 OP09-070",
+      "code": "OP09-070",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250318092449-5.webp?size=m",
+      "apparelId": 549077,
+      "price": 7400,
+      "change": 20.4
     }
   ],
   "losers": [
     {
-      "label": "보아 행콕 ST17-004",
-      "code": "ST17-004",
+      "label": "몽키 D. 루피 OP07-073 (프로모)",
+      "code": "OP07-073",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-10-05-ST17-004SPC-of.webp?size=m",
-      "apparelId": 911931,
-      "price": 101488,
-      "change": -31.9
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260227080201-0.webp?size=m",
+      "apparelId": 770153,
+      "price": 6532,
+      "change": -44.7
     },
     {
-      "label": "Monkey.D.Luffy P-106 (프로모)",
-      "code": "P-106",
+      "label": "에넬 OP15-060 (프로모)",
+      "code": "OP15-060",
       "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-12-04-007-of.webp?size=m",
-      "apparelId": 735753,
-      "price": 4357,
-      "change": -23.1
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-02-16-007-of.webp?size=m",
+      "apparelId": 764512,
+      "price": 8577,
+      "change": -27
     },
     {
-      "label": "몽키 D. 루피 EB04-061",
-      "code": "EB04-061",
-      "cardId": "JP::EB04-061",
+      "label": "상디 OP01-013",
+      "code": "OP01-013",
+      "cardId": "",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260130070837-0.webp?size=m",
-      "apparelId": 755033,
-      "price": 3719,
-      "change": -22.1
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OP01-013-1112.webp?size=m",
+      "apparelId": 157933,
+      "price": 4642,
+      "change": -23.9
     }
   ]
 }
