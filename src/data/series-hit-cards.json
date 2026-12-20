@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "basis": "snkrdunk_latest_trade_day_median",
   "source": "https://www.optcgkorea.com/api/market?summary=trade-latest",
   "sets": {
@@ -9,7 +9,7 @@
         {"apparelId":183372,"code":"EB01-046","name":"브룩","nameJp":"ブルック","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-046_p1.webp","singleJpy":5800,"singleDate":"2026-07-01","psa10Jpy":12000},
         {"apparelId":184355,"code":"EB01-056","name":"샬롯 플랑페","nameJp":"シャーロット・フランぺ","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-056_p1.webp","singleJpy":3900,"singleDate":"2024-04-21","psa10Jpy":12950},
         {"apparelId":183377,"code":"EB01-061","name":"Mr.2 봉쿠레(벤담)","nameJp":"Mr.2・ボン・クレー(ベンサム)","version":"SEC 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-061_p1.webp","singleJpy":3400,"singleDate":"2026-09-22","psa10Jpy":9000},
-        {"apparelId":183362,"code":"EB01-006","name":"토니토니 쵸파","nameJp":"トニートニー・チョッパー","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-006_p1.webp","singleJpy":3000,"singleDate":"2026-12-12","psa10Jpy":13500},
+        {"apparelId":183362,"code":"EB01-006","name":"토니토니 쵸파","nameJp":"トニートニー・チョッパー","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-006_p1.webp","singleJpy":3000,"singleDate":"2026-12-12","psa10Jpy":6499},
         {"apparelId":184352,"code":"EB01-052","name":"비올라","nameJp":"ヴィオラ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-052_p1.webp","singleJpy":2651,"singleDate":"2026-06-08","psa10Jpy":11880},
         {"apparelId":183373,"code":"EB01-048","name":"라분","nameJp":"ラブーン","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-048_p1.webp","singleJpy":2500,"singleDate":"2026-07-06","psa10Jpy":7500},
         {"apparelId":184336,"code":"EB01-021","name":"한냐발","nameJp":"ハンニャバル","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-021_p1.webp","singleJpy":2200,"singleDate":"2026-10-26","psa10Jpy":4800},
@@ -17,12 +17,12 @@
         {"apparelId":183360,"code":"EB01-003","name":"키드 & 킬러","nameJp":"キッド&キラー","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB01-003_p1.webp","singleJpy":1833,"singleDate":"2026-05-13","psa10Jpy":12000}
       ],
       "counts": {"manga":1,"sp":0,"parallel":18},
-      "box": {"basis":"listing","priceUsd":117,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":117,"date":"2026-12-20"}
     },
     "EB02": {
       "hitCards": [
         {"apparelId":503507,"code":"EB02-061","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/EB02-061_p2.webp","singleJpy":480000,"singleDate":"2026-11-10","psa10Jpy":597000},
-        {"apparelId":503454,"code":"OP05-060","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"리더 SP","image":null,"singleJpy":340000,"singleDate":"2026-10-08","psa10Jpy":350000},
+        {"apparelId":503454,"code":"OP05-060","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"리더 SP","image":null,"singleJpy":340000,"singleDate":"2026-10-08","psa10Jpy":349000},
         {"apparelId":503464,"code":"OP07-038","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"리더 SP","image":null,"singleJpy":140000,"singleDate":"2026-10-01","psa10Jpy":198000},
         {"apparelId":503472,"code":"OP08-058","name":"샬롯 푸딩","nameJp":"シャーロット・プリン","version":"리더 SP","image":null,"singleJpy":100000,"singleDate":"2026-08-20","psa10Jpy":41000},
         {"apparelId":503458,"code":"OP06-021","name":"페로나","nameJp":"ペローナ","version":"리더 SP","image":null,"singleJpy":80000,"singleDate":"2026-08-20","psa10Jpy":47499},
@@ -33,7 +33,7 @@
         {"apparelId":503451,"code":"OP05-001","name":"사보","nameJp":"サボ","version":"리더 SP","image":null,"singleJpy":50000,"singleDate":"2026-08-13","psa10Jpy":46000}
       ],
       "counts": {"manga":1,"sp":25,"parallel":15},
-      "box": {"basis":"listing","priceUsd":167,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":166,"date":"2026-12-20"}
     },
     "EB03": {
       "hitCards": [
@@ -45,50 +45,50 @@
         {"apparelId":710426,"code":"EB03-003","name":"우타","nameJp":"ウタ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB03-003_p2.webp","singleJpy":23750,"singleDate":"2026-12-19","psa10Jpy":46000},
         {"apparelId":710435,"code":"EB03-045","name":"페로나","nameJp":"ペローナ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB03-045_p2.webp","singleJpy":15000,"singleDate":"2026-12-03","psa10Jpy":33000},
         {"apparelId":710431,"code":"EB03-031","name":"빈스모크 레이주","nameJp":"ヴィンスモーク・レイジュ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB03-031_p2.webp","singleJpy":13000,"singleDate":"2026-12-03","psa10Jpy":23000},
-        {"apparelId":710434,"code":"EB03-042","name":"코알라","nameJp":"コアラ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB03-042_p2.webp","singleJpy":9000,"singleDate":"2026-11-28","psa10Jpy":15000},
-        {"apparelId":710428,"code":"EB03-018","name":"타시기","nameJp":"たしぎ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB03-018_p2.webp","singleJpy":7500,"singleDate":"2026-10-20","psa10Jpy":25500}
+        {"apparelId":714615,"code":"EB03-026","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB03-026_p1.webp","singleJpy":11000,"singleDate":"2026-11-27","psa10Jpy":7200},
+        {"apparelId":710434,"code":"EB03-042","name":"코알라","nameJp":"コアラ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB03-042_p2.webp","singleJpy":9000,"singleDate":"2026-11-28","psa10Jpy":15000}
       ],
       "counts": {"manga":1,"sp":9,"parallel":18},
-      "box": {"basis":"listing","priceUsd":79,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":79,"date":"2026-12-20"}
     },
     "EB04": {
       "hitCards": [
         {"apparelId":751303,"code":"EB04-044","name":"코비","nameJp":"コビー","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/EB04-044_p2.webp","singleJpy":95000,"singleDate":"2026-10-06","psa10Jpy":104999},
         {"apparelId":751310,"code":"PRB02-006","name":"롤로노아 조로","nameJp":"ロロノア・ゾロ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/PRB02-006_p2.webp","singleJpy":78000,"singleDate":"2026-10-06","psa10Jpy":104500},
-        {"apparelId":751309,"code":"OP11-106","name":"제우스","nameJp":"ゼウス","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP11-106_p2.webp","singleJpy":25000,"singleDate":"2026-11-28","psa10Jpy":32000},
-        {"apparelId":751311,"code":"PRB02-014","name":"사보","nameJp":"サボ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/PRB02-014_p2.webp","singleJpy":16000,"singleDate":"2026-10-15","psa10Jpy":22000},
+        {"apparelId":751309,"code":"OP11-106","name":"제우스","nameJp":"ゼウス","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP11-106_p2.webp","singleJpy":25000,"singleDate":"2026-11-28","psa10Jpy":31600},
+        {"apparelId":751311,"code":"PRB02-014","name":"사보","nameJp":"サボ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/PRB02-014_p2.webp","singleJpy":16000,"singleDate":"2026-10-15","psa10Jpy":23000},
         {"apparelId":751292,"code":"EB04-003","name":"스모커 & 타시기","nameJp":"スモーカー＆たしぎ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/EB04-003_p1.webp","singleJpy":12116,"singleDate":"2026-08-16","psa10Jpy":10900},
         {"apparelId":751307,"code":"EB04-058","name":"볼사리노","nameJp":"ボルサリーノ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB04-058_p1.webp","singleJpy":8650,"singleDate":"2026-11-04","psa10Jpy":8999},
-        {"apparelId":751290,"code":"EB04-001","name":"쥬얼리 보니","nameJp":"ジュエリー・ボニー","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB04-001_p1.webp","singleJpy":8000,"singleDate":"2026-10-12","psa10Jpy":13000},
+        {"apparelId":751290,"code":"EB04-001","name":"쥬얼리 보니","nameJp":"ジュエリー・ボニー","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB04-001_p1.webp","singleJpy":8000,"singleDate":"2026-10-12","psa10Jpy":13800},
         {"apparelId":751632,"code":"EB04-007","name":"롤로노아 조로","nameJp":"ロロノア・ゾロ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB04-007_p1.webp","singleJpy":8000,"singleDate":"2026-10-11","psa10Jpy":8800},
         {"apparelId":751301,"code":"EB04-039","name":"유스타스 키드","nameJp":"ユースタス・キッド","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/EB04-039_p1.webp","singleJpy":6980,"singleDate":"2026-11-30","psa10Jpy":10500},
         {"apparelId":755030,"code":"EB04-058","name":"볼사리노","nameJp":"ボルサリーノ","version":"SR","image":"https://cards.optcgkorea.com/cards/JP/EB04-058.webp","singleJpy":5850,"singleDate":"2026-11-02","psa10Jpy":20000}
       ],
       "counts": {"manga":1,"sp":6,"parallel":16},
-      "box": {"basis":"listing","priceUsd":71,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":69,"date":"2026-12-20"}
     },
     "EB05": {
       "hitCards": [
-        {"apparelId":911918,"code":"EB05-055","name":"나미","nameJp":"ナミ","version":"SR 패러렐","image":null,"singleJpy":220000,"singleDate":"2026-12-08","psa10Jpy":272800},
-        {"apparelId":911903,"code":"EB05-010","name":"니코 로빈","nameJp":"ニコ・ロビン","version":"리더 슈퍼 패러렐","image":null,"singleJpy":82500,"singleDate":"2026-12-18","psa10Jpy":110000},
-        {"apparelId":911931,"code":"ST17-004","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST17-004_p3.webp","singleJpy":59999,"singleDate":"2026-12-18","psa10Jpy":90000},
+        {"apparelId":911918,"code":"EB05-055","name":"나미","nameJp":"ナミ","version":"SR 패러렐","image":null,"singleJpy":220000,"singleDate":"2026-12-08","psa10Jpy":280000},
+        {"apparelId":911903,"code":"EB05-010","name":"니코 로빈","nameJp":"ニコ・ロビン","version":"리더 슈퍼 패러렐","image":null,"singleJpy":82500,"singleDate":"2026-12-18","psa10Jpy":111667},
+        {"apparelId":911931,"code":"ST17-004","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST17-004_p3.webp","singleJpy":57777,"singleDate":"2026-12-19","psa10Jpy":90000},
         {"apparelId":911904,"code":"EB05-014","name":"시라호시","nameJp":"しらほし","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/EB05-014_p2.webp","singleJpy":50000,"singleDate":"2026-12-16","psa10Jpy":90500},
-        {"apparelId":911930,"code":"OP17-109","name":"샬롯 푸딩","nameJp":"シャーロット・プリン","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP17-109_p1.webp","singleJpy":24000,"singleDate":"2026-12-19","psa10Jpy":null},
-        {"apparelId":911906,"code":"EB05-016","name":"니코 로빈","nameJp":"ニコ・ロビン","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB05-016_p2.webp","singleJpy":20000,"singleDate":"2026-12-15","psa10Jpy":46000},
-        {"apparelId":911922,"code":"OP01-016","name":"나미","nameJp":"ナミ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP01-016_p9.webp","singleJpy":19250,"singleDate":"2026-12-16","psa10Jpy":44800},
-        {"apparelId":911911,"code":"EB05-031","name":"빈스모크 레이주","nameJp":"ヴィンスモーク・レイジュ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/EB05-031_p1.webp","singleJpy":15800,"singleDate":"2026-12-19","psa10Jpy":null},
-        {"apparelId":911900,"code":"EB05-006","name":"ミス・バッキンガム・ステューシー","nameJp":"ミス・バッキンガム・ステューシー","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB05-006_p2.webp","singleJpy":12000,"singleDate":"2026-12-18","psa10Jpy":48000},
-        {"apparelId":911926,"code":"OP14-033","name":"페로나","nameJp":"ペローナ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP14-033_p3.webp","singleJpy":9000,"singleDate":"2026-12-17","psa10Jpy":null}
+        {"apparelId":911930,"code":"OP17-109","name":"샬롯 푸딩","nameJp":"シャーロット・プリン","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP17-109_p1.webp","singleJpy":23750,"singleDate":"2026-12-19","psa10Jpy":null},
+        {"apparelId":911906,"code":"EB05-016","name":"니코 로빈","nameJp":"ニコ・ロビン","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB05-016_p2.webp","singleJpy":23500,"singleDate":"2026-12-19","psa10Jpy":46000},
+        {"apparelId":911922,"code":"OP01-016","name":"나미","nameJp":"ナミ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP01-016_p9.webp","singleJpy":19480,"singleDate":"2026-12-19","psa10Jpy":44800},
+        {"apparelId":911911,"code":"EB05-031","name":"빈스모크 레이주","nameJp":"ヴィンスモーク・レイジュ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/EB05-031_p1.webp","singleJpy":15100,"singleDate":"2026-12-19","psa10Jpy":null},
+        {"apparelId":911900,"code":"EB05-006","name":"ミス・バッキンガム・ステューシー","nameJp":"ミス・バッキンガム・ステューシー","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB05-006_p2.webp","singleJpy":11900,"singleDate":"2026-12-19","psa10Jpy":48000},
+        {"apparelId":911927,"code":"OP14-041","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"리더","image":"https://cards.optcgkorea.com/cards/JP/OP14-041_p2.webp","singleJpy":9000,"singleDate":"2026-12-19","psa10Jpy":32000}
       ],
       "counts": {"manga":1,"sp":8,"parallel":20},
-      "box": {"basis":"listing","priceUsd":54,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":53,"date":"2026-12-20"}
     },
     "OP01": {
       "hitCards": [
         {"apparelId":93520,"code":"OP01-120","name":"샹크스","nameJp":"シャンクス","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP01-120_p2.webp","singleJpy":120000,"singleDate":"2026-12-17","psa10Jpy":199999},
         {"apparelId":93519,"code":"OP01-003","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-003_p1.webp","singleJpy":43500,"singleDate":"2026-12-07","psa10Jpy":64800},
-        {"apparelId":104428,"code":"OP01-001","name":"롤로노아 조로","nameJp":"ロロノア・ゾロ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-001_p2.webp","singleJpy":28000,"singleDate":"2026-11-21","psa10Jpy":43500},
-        {"apparelId":93521,"code":"OP01-016","name":"나미","nameJp":"ナミ","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-016_p2.webp","singleJpy":12990,"singleDate":"2026-12-07","psa10Jpy":20500},
+        {"apparelId":104428,"code":"OP01-001","name":"롤로노아 조로","nameJp":"ロロノア・ゾロ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-001_p2.webp","singleJpy":27850,"singleDate":"2026-12-19","psa10Jpy":40000},
+        {"apparelId":93521,"code":"OP01-016","name":"나미","nameJp":"ナミ","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-016_p2.webp","singleJpy":12990,"singleDate":"2026-12-07","psa10Jpy":20000},
         {"apparelId":93522,"code":"OP01-002","name":"트라팔가 로","nameJp":"トラファルガー・ロー","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-002_p1.webp","singleJpy":11000,"singleDate":"2026-12-13","psa10Jpy":18000},
         {"apparelId":93514,"code":"OP01-025","name":"롤로노아 조로","nameJp":"ロロノア・ゾロ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-025_p1.webp","singleJpy":7200,"singleDate":"2026-10-24","psa10Jpy":17800},
         {"apparelId":94872,"code":"OP01-060","name":"돈키호테 도플라밍고","nameJp":"ドンキホーテ・ドフラミンゴ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-060_p1.webp","singleJpy":6980,"singleDate":"2026-07-17","psa10Jpy":14500},
@@ -97,7 +97,7 @@
         {"apparelId":93518,"code":"OP01-093","name":"울티","nameJp":"うるティ","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP01-093_p1.webp","singleJpy":5200,"singleDate":"2024-03-07","psa10Jpy":4800}
       ],
       "counts": {"manga":1,"sp":0,"parallel":28},
-      "box": {"basis":"listing","priceUsd":198,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":209,"date":"2026-12-20"}
     },
     "OP02": {
       "hitCards": [
@@ -113,7 +113,7 @@
         {"apparelId":102430,"code":"OP02-049","name":"엠포리오 이반코프","nameJp":"エンポリオ・イワンコフ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP02-049_p1.webp","singleJpy":2999,"singleDate":"2026-06-15","psa10Jpy":11999}
       ],
       "counts": {"manga":1,"sp":0,"parallel":31},
-      "box": {"basis":"listing","priceUsd":108,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":108,"date":"2026-12-20"}
     },
     "OP03": {
       "hitCards": [
@@ -129,7 +129,7 @@
         {"apparelId":112960,"code":"OP03-077","name":"샬롯 링링","nameJp":"シャーロット・リンリン","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP03-077_p1.webp","singleJpy":3000,"singleDate":"2026-06-15","psa10Jpy":17500}
       ],
       "counts": {"manga":1,"sp":4,"parallel":26},
-      "box": {"basis":"listing","priceUsd":111,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":110,"date":"2026-12-20"}
     },
     "OP04": {
       "hitCards": [
@@ -139,29 +139,29 @@
         {"apparelId":126034,"code":"OP04-001","name":"네펠타리 비비","nameJp":"ネフェルタリ・ビビ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP04-001_p1.webp","singleJpy":7500,"singleDate":"2026-09-25","psa10Jpy":19000},
         {"apparelId":126179,"code":"OP02-004","name":"에드워드 뉴게이트","nameJp":"エドワード・ニューゲート","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP02-004_p2.webp","singleJpy":6500,"singleDate":"2026-11-09","psa10Jpy":15000},
         {"apparelId":126181,"code":"OP02-099","name":"사카즈키","nameJp":"サカズキ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP02-099_p5.webp","singleJpy":6500,"singleDate":"2026-08-09","psa10Jpy":23000},
-        {"apparelId":126080,"code":"OP04-039","name":"레베카","nameJp":"レベッカ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP04-039_p1.webp","singleJpy":6200,"singleDate":"2026-07-22","psa10Jpy":9900},
+        {"apparelId":126080,"code":"OP04-039","name":"레베카","nameJp":"レベッカ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP04-039_p1.webp","singleJpy":6200,"singleDate":"2026-07-22","psa10Jpy":6980},
         {"apparelId":126054,"code":"OP04-019","name":"돈키호테 도플라밍고","nameJp":"ドンキホーテ・ドフラミンゴ","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP04-019_p1.webp","singleJpy":4980,"singleDate":"2026-07-01","psa10Jpy":19800},
         {"apparelId":126103,"code":"OP04-058","name":"크로커다일","nameJp":"クロコダイル","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP04-058_p1.webp","singleJpy":4480,"singleDate":"2026-07-27","psa10Jpy":20000},
         {"apparelId":126180,"code":"OP02-085","name":"마젤란","nameJp":"マゼラン","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP02-085_p2.webp","singleJpy":3750,"singleDate":"2026-04-27","psa10Jpy":13000}
       ],
       "counts": {"manga":1,"sp":5,"parallel":20},
-      "box": {"basis":"listing","priceUsd":84,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":84,"date":"2026-12-20"}
     },
     "OP05": {
       "hitCards": [
         {"apparelId":135439,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP05-119_p2.webp","singleJpy":700000,"singleDate":"2026-12-03","psa10Jpy":1085000},
         {"apparelId":135441,"code":"ST01-012","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SR 패러렐","image":null,"singleJpy":600000,"singleDate":"2026-12-03","psa10Jpy":789000},
-        {"apparelId":135449,"code":"OP05-069","name":"트라팔가 로","nameJp":"トラファルガー・ロー","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP05-069_p2.webp","singleJpy":95000,"singleDate":"2026-11-14","psa10Jpy":138000},
+        {"apparelId":135449,"code":"OP05-069","name":"트라팔가 로","nameJp":"トラファルガー・ロー","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP05-069_p2.webp","singleJpy":95000,"singleDate":"2026-11-14","psa10Jpy":132000},
         {"apparelId":135425,"code":"OP05-074","name":"유스타스 키드","nameJp":"ユースタス・キッド","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP05-074_p2.webp","singleJpy":65000,"singleDate":"2026-12-02","psa10Jpy":109000},
         {"apparelId":135442,"code":"OP01-016","name":"나미","nameJp":"ナミ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP01-016_p5.webp","singleJpy":26800,"singleDate":"2026-12-16","psa10Jpy":35000},
         {"apparelId":135445,"code":"OP02-120","name":"우타","nameJp":"ウタ","version":"SEC SP","image":"https://cards.optcgkorea.com/cards/JP/OP02-120_p2.webp","singleJpy":18500,"singleDate":"2026-11-16","psa10Jpy":22000},
-        {"apparelId":135438,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP05-119_p1.webp","singleJpy":15500,"singleDate":"2026-12-13","psa10Jpy":31000},
+        {"apparelId":135438,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP05-119_p1.webp","singleJpy":15000,"singleDate":"2026-12-13","psa10Jpy":31000},
         {"apparelId":135447,"code":"OP05-100","name":"에넬","nameJp":"エネル","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP05-100_p2.webp","singleJpy":13000,"singleDate":"2026-10-10","psa10Jpy":14750},
         {"apparelId":135443,"code":"OP01-121","name":"야마토","nameJp":"ヤマト","version":"SEC SP","image":"https://cards.optcgkorea.com/cards/JP/OP01-121_p2.webp","singleJpy":12000,"singleDate":"2026-10-17","psa10Jpy":20400},
         {"apparelId":135444,"code":"OP04-044","name":"카이도","nameJp":"カイドウ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP04-044_p2.webp","singleJpy":8000,"singleDate":"2026-11-13","psa10Jpy":14800}
       ],
       "counts": {"manga":3,"sp":6,"parallel":25},
-      "box": {"basis":"listing","priceUsd":248,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":248,"date":"2026-12-20"}
     },
     "OP06": {
       "hitCards": [
@@ -177,7 +177,7 @@
         {"apparelId":158329,"code":"OP06-022","name":"야마토","nameJp":"ヤマト","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP06-022_p1.webp","singleJpy":3800,"singleDate":"2026-10-04","psa10Jpy":8444}
       ],
       "counts": {"manga":1,"sp":6,"parallel":24},
-      "box": {"basis":"listing","priceUsd":129,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":129,"date":"2026-12-20"}
     },
     "OP07": {
       "hitCards": [
@@ -193,7 +193,7 @@
         {"apparelId":185182,"code":"OP07-109","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP07-109_p1.webp","singleJpy":4000,"singleDate":"2026-11-28","psa10Jpy":5375}
       ],
       "counts": {"manga":1,"sp":6,"parallel":24},
-      "box": {"basis":"listing","priceUsd":84,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":84,"date":"2026-12-20"}
     },
     "OP08": {
       "hitCards": [
@@ -209,7 +209,7 @@
         {"apparelId":265670,"code":"OP08-001","name":"토니토니 쵸파","nameJp":"トニートニー・チョッパー","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP08-001_p1.webp","singleJpy":3500,"singleDate":"2026-10-04","psa10Jpy":7600}
       ],
       "counts": {"manga":1,"sp":6,"parallel":24},
-      "box": {"basis":"listing","priceUsd":57,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":57,"date":"2026-12-20"}
     },
     "OP09": {
       "hitCards": [
@@ -218,14 +218,14 @@
         {"apparelId":349475,"code":"OP09-119","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP09-119_p2.webp","singleJpy":250000,"singleDate":"2026-11-16","psa10Jpy":340000},
         {"apparelId":349418,"code":"OP09-004","name":"샹크스","nameJp":"シャンクス","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP09-004_p2.webp","singleJpy":135000,"singleDate":"2026-12-18","psa10Jpy":225000},
         {"apparelId":349441,"code":"OP09-051","name":"버기","nameJp":"バギー","version":"R 망가","image":"https://cards.optcgkorea.com/cards/JP/OP09-051_p2.webp","singleJpy":98000,"singleDate":"2026-10-08","psa10Jpy":140000},
-        {"apparelId":349476,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC SP","image":"https://cards.optcgkorea.com/cards/JP/OP05-119_p5.webp","singleJpy":45000,"singleDate":"2026-11-29","psa10Jpy":84500},
+        {"apparelId":349476,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC SP","image":"https://cards.optcgkorea.com/cards/JP/OP05-119_p5.webp","singleJpy":45000,"singleDate":"2026-11-29","psa10Jpy":81000},
         {"apparelId":349481,"code":"OP05-067","name":"조로주로","nameJp":"ゾロ十郎","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP05-067_p4.webp","singleJpy":34000,"singleDate":"2026-11-01","psa10Jpy":37999},
         {"apparelId":349478,"code":"OP07-051","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP07-051_p3.webp","singleJpy":33000,"singleDate":"2026-10-24","psa10Jpy":52000},
-        {"apparelId":349482,"code":"OP08-106","name":"나미","nameJp":"ナミ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP08-106_p5.webp","singleJpy":32000,"singleDate":"2026-11-06","psa10Jpy":45500},
+        {"apparelId":349482,"code":"OP08-106","name":"나미","nameJp":"ナミ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP08-106_p5.webp","singleJpy":32000,"singleDate":"2026-11-06","psa10Jpy":46000},
         {"apparelId":349461,"code":"OP09-093","name":"마샬 D. 티치","nameJp":"マーシャル・Ｄ・ティーチ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP09-093_p3.webp","singleJpy":16500,"singleDate":"2026-12-14","psa10Jpy":20000}
       ],
       "counts": {"manga":5,"sp":10,"parallel":23},
-      "box": {"basis":"listing","priceUsd":105,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":105,"date":"2026-12-20"}
     },
     "OP10": {
       "hitCards": [
@@ -241,13 +241,13 @@
         {"apparelId":451383,"code":"OP10-045","name":"캐번디시","nameJp":"キャベンディッシュ","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP10-045_p1.webp","singleJpy":3000,"singleDate":"2026-09-10","psa10Jpy":12000}
       ],
       "counts": {"manga":1,"sp":6,"parallel":23},
-      "box": {"basis":"listing","priceUsd":73,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":73,"date":"2026-12-20"}
     },
     "OP11": {
       "hitCards": [
-        {"apparelId":515455,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC SP 금색","image":null,"singleJpy":1080000,"singleDate":"2026-11-04","psa10Jpy":1720000},
+        {"apparelId":515455,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC SP 금색","image":null,"singleJpy":1080000,"singleDate":"2026-11-04","psa10Jpy":1650000},
         {"apparelId":515454,"code":"OP05-119","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"SEC SP 은색","image":null,"singleJpy":450000,"singleDate":"2026-04-06","psa10Jpy":870000},
-        {"apparelId":519929,"code":"OP11-118","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP11-118_p2.webp","singleJpy":110000,"singleDate":"2026-12-19","psa10Jpy":173900},
+        {"apparelId":519929,"code":"OP11-118","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP11-118_p2.webp","singleJpy":110000,"singleDate":"2026-12-19","psa10Jpy":170000},
         {"apparelId":520548,"code":"OP11-080","name":"기어 2","nameJp":"ギア2","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP11-080_p1.webp","singleJpy":34500,"singleDate":"2026-12-19","psa10Jpy":58799},
         {"apparelId":520558,"code":"ST18-005","name":"루피타로","nameJp":"ルフィ太郎","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST18-005_p1.webp","singleJpy":19000,"singleDate":"2026-12-18","psa10Jpy":41999},
         {"apparelId":520557,"code":"ST16-004","name":"샹크스","nameJp":"シャンクス","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST16-004_p1.webp","singleJpy":13000,"singleDate":"2026-11-24","psa10Jpy":22000},
@@ -257,11 +257,11 @@
         {"apparelId":520539,"code":"OP11-018","name":"어니스티 임팩트","nameJp":"実直拳骨","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP11-018_p1.webp","singleJpy":6500,"singleDate":"2026-12-11","psa10Jpy":14500}
       ],
       "counts": {"manga":1,"sp":8,"parallel":25},
-      "box": {"basis":"listing","priceUsd":179,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":179,"date":"2026-12-20"}
     },
     "OP12": {
       "hitCards": [
-        {"apparelId":588863,"code":"OP09-093","name":"마샬 D. 티치","nameJp":"マーシャル・Ｄ・ティーチ","version":"SR SP 금색","image":null,"singleJpy":230000,"singleDate":"2026-10-18","psa10Jpy":300000},
+        {"apparelId":588863,"code":"OP09-093","name":"마샬 D. 티치","nameJp":"マーシャル・Ｄ・ティーチ","version":"SR SP 금색","image":null,"singleJpy":230000,"singleDate":"2026-10-18","psa10Jpy":247500},
         {"apparelId":588864,"code":"OP09-093","name":"마샬 D. 티치","nameJp":"マーシャル・Ｄ・ティーチ","version":"SR SP 은색","image":null,"singleJpy":160000,"singleDate":"2026-07-26","psa10Jpy":142000},
         {"apparelId":588855,"code":"OP12-118","name":"쥬얼리 보니","nameJp":"ジュエリー・ボニー","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP12-118_p2.webp","singleJpy":64999,"singleDate":"2026-12-16","psa10Jpy":121000},
         {"apparelId":588842,"code":"OP12-037","name":"귀기 구검류 아수라 발검 망자의 장난","nameJp":"鬼気 九刀流 阿修羅 抜剣 亡者戯","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP12-037_p1.webp","singleJpy":28200,"singleDate":"2026-11-07","psa10Jpy":37200},
@@ -273,7 +273,7 @@
         {"apparelId":588859,"code":"OP06-050","name":"타시기","nameJp":"たしぎ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP06-050_p2.webp","singleJpy":6400,"singleDate":"2026-09-05","psa10Jpy":16500}
       ],
       "counts": {"manga":1,"sp":8,"parallel":23},
-      "box": {"basis":"listing","priceUsd":98,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":96,"date":"2026-12-20"}
     },
     "OP13": {
       "hitCards": [
@@ -281,7 +281,7 @@
         {"apparelId":676005,"code":"OP13-119","name":"포트거스 D. 에이스","nameJp":"ポートガス・Ｄ・エース","version":"SEC 망가 레드","image":"https://cards.optcgkorea.com/cards/JP/OP13-119_p3.webp","singleJpy":605000,"singleDate":"2026-11-21","psa10Jpy":989000},
         {"apparelId":676007,"code":"OP13-120","name":"사보","nameJp":"サボ","version":"SEC 망가 레드","image":"https://cards.optcgkorea.com/cards/JP/OP13-120_p3.webp","singleJpy":550000,"singleDate":"2026-08-27","psa10Jpy":640000},
         {"apparelId":676002,"code":"OP13-118","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP13-118_p2.webp","singleJpy":210000,"singleDate":"2026-12-03","psa10Jpy":325000},
-        {"apparelId":676004,"code":"OP13-119","name":"포트거스 D. 에이스","nameJp":"ポートガス・Ｄ・エース","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP13-119_p2.webp","singleJpy":100000,"singleDate":"2026-12-14","psa10Jpy":174500},
+        {"apparelId":676004,"code":"OP13-119","name":"포트거스 D. 에이스","nameJp":"ポートガス・Ｄ・エース","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP13-119_p2.webp","singleJpy":100000,"singleDate":"2026-12-14","psa10Jpy":160000},
         {"apparelId":676000,"code":"OP09-004","name":"샹크스","nameJp":"シャンクス","version":"SR SP 금색","image":null,"singleJpy":93000,"singleDate":"2026-10-08","psa10Jpy":142000},
         {"apparelId":676006,"code":"OP13-120","name":"사보","nameJp":"サボ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP13-120_p2.webp","singleJpy":62000,"singleDate":"2026-11-22","psa10Jpy":115000},
         {"apparelId":676001,"code":"OP09-004","name":"샹크스","nameJp":"シャンクス","version":"SR SP 은색","image":null,"singleJpy":47777,"singleDate":"2026-12-19","psa10Jpy":88800},
@@ -289,7 +289,7 @@
         {"apparelId":676062,"code":"OP13-083","name":"제이가르시아 새턴 성","nameJp":"ジェイガルシア・サターン聖","version":"R 패러렐","image":null,"singleJpy":20741,"singleDate":"2026-10-22","psa10Jpy":26833}
       ],
       "counts": {"manga":6,"sp":11,"parallel":35},
-      "box": {"basis":"listing","priceUsd":107,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":108,"date":"2026-12-20"}
     },
     "OP14": {
       "hitCards": [
@@ -302,74 +302,74 @@
         {"apparelId":728126,"code":"OP06-093","name":"페로나","nameJp":"ペローナ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP06-093_p3.webp","singleJpy":12000,"singleDate":"2026-12-14","psa10Jpy":16000},
         {"apparelId":728141,"code":"OP14-041","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP14-041_p1.webp","singleJpy":12000,"singleDate":"2026-12-13","psa10Jpy":17800},
         {"apparelId":728131,"code":"OP12-030","name":"쥬라큘 미호크","nameJp":"ジュラキュール・ミホーク","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP12-030_p2.webp","singleJpy":9000,"singleDate":"2026-11-28","psa10Jpy":19000},
-        {"apparelId":728155,"code":"OP14-112","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP14-112_p1.webp","singleJpy":8200,"singleDate":"2026-11-25","psa10Jpy":12630}
+        {"apparelId":728155,"code":"OP14-112","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP14-112_p1.webp","singleJpy":8200,"singleDate":"2026-11-25","psa10Jpy":14000}
       ],
       "counts": {"manga":1,"sp":8,"parallel":24},
-      "box": {"basis":"listing","priceUsd":53,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":52,"date":"2026-12-20"}
     },
     "OP15": {
       "hitCards": [
-        {"apparelId":764635,"code":"OP15-118","name":"에넬","nameJp":"エネル","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP15-118_p2.webp","singleJpy":70000,"singleDate":"2026-12-17","psa10Jpy":111400},
-        {"apparelId":764614,"code":"OP12-014","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP12-014_p2.webp","singleJpy":29999,"singleDate":"2026-12-17","psa10Jpy":49000},
-        {"apparelId":764639,"code":"ST26-005","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST26-005_p1.webp","singleJpy":26000,"singleDate":"2026-12-18","psa10Jpy":34250},
+        {"apparelId":764635,"code":"OP15-118","name":"에넬","nameJp":"エネル","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP15-118_p2.webp","singleJpy":70000,"singleDate":"2026-12-17","psa10Jpy":105000},
+        {"apparelId":764614,"code":"OP12-014","name":"보아 행콕","nameJp":"ボア・ハンコック","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP12-014_p2.webp","singleJpy":29999,"singleDate":"2026-12-17","psa10Jpy":48867},
+        {"apparelId":764639,"code":"ST26-005","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST26-005_p1.webp","singleJpy":26000,"singleDate":"2026-12-18","psa10Jpy":31800},
         {"apparelId":764615,"code":"OP13-031","name":"트라팔가 로","nameJp":"トラファルガー・ロー","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP13-031_p1.webp","singleJpy":19933,"singleDate":"2026-11-14","psa10Jpy":19500},
-        {"apparelId":764629,"code":"OP15-086","name":"나미","nameJp":"ナミ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-086_p1.webp","singleJpy":13000,"singleDate":"2026-12-13","psa10Jpy":36297},
-        {"apparelId":764627,"code":"OP15-077","name":"뇌룡","nameJp":"雷龍","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-077_p1.webp","singleJpy":11000,"singleDate":"2026-12-13","psa10Jpy":14800},
-        {"apparelId":764613,"code":"EB02-052","name":"에넬","nameJp":"エネル","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB02-052_p2.webp","singleJpy":7500,"singleDate":"2026-12-08","psa10Jpy":14944},
+        {"apparelId":764629,"code":"OP15-086","name":"나미","nameJp":"ナミ","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-086_p1.webp","singleJpy":13000,"singleDate":"2026-12-13","psa10Jpy":35833},
+        {"apparelId":764627,"code":"OP15-077","name":"뇌룡","nameJp":"雷龍","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-077_p1.webp","singleJpy":11000,"singleDate":"2026-12-13","psa10Jpy":14500},
+        {"apparelId":764613,"code":"EB02-052","name":"에넬","nameJp":"エネル","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB02-052_p2.webp","singleJpy":7000,"singleDate":"2026-12-20","psa10Jpy":14944},
         {"apparelId":764616,"code":"OP13-042","name":"에드워드 뉴게이트","nameJp":"エドワード・ニューゲート","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP13-042_p2.webp","singleJpy":7000,"singleDate":"2026-12-10","psa10Jpy":17900},
-        {"apparelId":764634,"code":"OP15-116","name":"고무고무 황금 라이플","nameJp":"ゴムゴムの黄金回転弾","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-116_p1.webp","singleJpy":6800,"singleDate":"2026-12-11","psa10Jpy":11200},
+        {"apparelId":764634,"code":"OP15-116","name":"고무고무 황금 라이플","nameJp":"ゴムゴムの黄金回転弾","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-116_p1.webp","singleJpy":6800,"singleDate":"2026-12-11","psa10Jpy":11000},
         {"apparelId":764628,"code":"OP15-078","name":"만개의 번개","nameJp":"万雷","version":"SR 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP15-078_p1.webp","singleJpy":3966,"singleDate":"2026-12-02","psa10Jpy":15000}
       ],
       "counts": {"manga":1,"sp":5,"parallel":23},
-      "box": {"basis":"listing","priceUsd":45,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":44,"date":"2026-12-20"}
     },
     "OP16": {
       "hitCards": [
-        {"apparelId":822604,"code":"OP16-073","name":"볼사리노","nameJp":"ボルサリーノ","version":"R 망가","image":"https://cards.optcgkorea.com/cards/JP/OP16-073_p2.webp","singleJpy":150000,"singleDate":"2026-10-27","psa10Jpy":149500},
-        {"apparelId":822600,"code":"OP16-063","name":"쿠잔","nameJp":"クザン","version":"R 망가","image":"https://cards.optcgkorea.com/cards/JP/OP16-063_p2.webp","singleJpy":122222,"singleDate":"2026-11-10","psa10Jpy":171950},
+        {"apparelId":822604,"code":"OP16-073","name":"볼사리노","nameJp":"ボルサリーノ","version":"R 망가","image":"https://cards.optcgkorea.com/cards/JP/OP16-073_p2.webp","singleJpy":150000,"singleDate":"2026-10-27","psa10Jpy":145000},
+        {"apparelId":822600,"code":"OP16-063","name":"쿠잔","nameJp":"クザン","version":"R 망가","image":"https://cards.optcgkorea.com/cards/JP/OP16-063_p2.webp","singleJpy":122222,"singleDate":"2026-11-10","psa10Jpy":165000},
         {"apparelId":822602,"code":"OP16-065","name":"사카즈키","nameJp":"サカズキ","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP16-065_p2.webp","singleJpy":120000,"singleDate":"2026-12-17","psa10Jpy":168000},
         {"apparelId":822582,"code":"OP14-084","name":"미스 올 선데이","nameJp":"ミス・オールサンデー","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP14-084_p2.webp","singleJpy":30000,"singleDate":"2026-12-06","psa10Jpy":34500},
         {"apparelId":822583,"code":"ST15-005","name":"포트거스 D. 에이스","nameJp":"ポートガス・D・エース","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST15-005_p1.webp","singleJpy":9500,"singleDate":"2026-11-16","psa10Jpy":17000},
         {"apparelId":822611,"code":"OP16-116","name":"ゼハハハハハハ!!!","nameJp":"ゼハハハハハハ!!!","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP16-116_p1.webp","singleJpy":8800,"singleDate":"2026-12-13","psa10Jpy":17000},
         {"apparelId":822578,"code":"EB04-054","name":"바솔로뮤 쿠마","nameJp":"バーソロミュー・くま","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/EB04-054_p1.webp","singleJpy":6500,"singleDate":"2026-12-17","psa10Jpy":13980},
         {"apparelId":822580,"code":"OP11-067","name":"샬롯 카타쿠리","nameJp":"シャーロット・カタクリ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP11-067_p2.webp","singleJpy":5000,"singleDate":"2026-12-19","psa10Jpy":14000},
-        {"apparelId":822605,"code":"OP16-079","name":"야마토","nameJp":"ヤマト","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP16-079_p1.webp","singleJpy":4999,"singleDate":"2026-12-01","psa10Jpy":8500},
+        {"apparelId":822605,"code":"OP16-079","name":"야마토","nameJp":"ヤマト","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP16-079_p1.webp","singleJpy":4999,"singleDate":"2026-12-01","psa10Jpy":12000},
         {"apparelId":822613,"code":"OP16-119","name":"마샬 D. 티치","nameJp":"マーシャル・Ｄ・ティーチ","version":"SEC 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP16-119_p1.webp","singleJpy":4500,"singleDate":"2026-12-15","psa10Jpy":8800}
       ],
       "counts": {"manga":3,"sp":6,"parallel":26},
-      "box": {"basis":"listing","priceUsd":44,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":44,"date":"2026-12-20"}
     },
     "OP17": {
       "hitCards": [
         {"apparelId":871034,"code":"EB04-061","name":"몽키 D. 루피","nameJp":"モンキー・D・ルフィ","version":"해적단 슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/EB04-061_p3.webp","singleJpy":1130000,"singleDate":"2026-12-17","psa10Jpy":1300000},
         {"apparelId":871062,"code":"OP17-118","name":"록스 D. 지벡","nameJp":"ロックス・Ｄ・ジーベック","version":"해적단 슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP17-118_p2.webp","singleJpy":458000,"singleDate":"2026-12-17","psa10Jpy":627000},
         {"apparelId":871066,"code":"OP17-022","name":"샹크스","nameJp":"シャンクス","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP17-022_p2.webp","singleJpy":119999,"singleDate":"2026-12-11","psa10Jpy":186000},
-        {"apparelId":871055,"code":"OP17-079","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"리더 슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP17-079_p2.webp","singleJpy":101000,"singleDate":"2026-12-17","psa10Jpy":155125},
+        {"apparelId":871055,"code":"OP17-079","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"리더 슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP17-079_p2.webp","singleJpy":99999,"singleDate":"2026-12-19","psa10Jpy":155125},
         {"apparelId":871067,"code":"OP17-062","name":"카이도","nameJp":"カイドウ","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP17-062_p2.webp","singleJpy":72999,"singleDate":"2026-12-12","psa10Jpy":121000},
         {"apparelId":871065,"code":"OP17-005","name":"에드워드 뉴게이트","nameJp":"エドワード・ニューゲート","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP17-005_p2.webp","singleJpy":71000,"singleDate":"2026-12-11","psa10Jpy":137800},
-        {"apparelId":871068,"code":"OP17-112","name":"샬롯 링링","nameJp":"シャーロット・リンリン","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP17-112_p2.webp","singleJpy":65000,"singleDate":"2026-12-15","psa10Jpy":102993},
-        {"apparelId":871069,"code":"ST31-004","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST31-004_p1.webp","singleJpy":49999,"singleDate":"2026-12-18","psa10Jpy":95000},
+        {"apparelId":871068,"code":"OP17-112","name":"샬롯 링링","nameJp":"シャーロット・リンリン","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP17-112_p2.webp","singleJpy":65000,"singleDate":"2026-12-15","psa10Jpy":100000},
+        {"apparelId":871069,"code":"ST31-004","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST31-004_p1.webp","singleJpy":50000,"singleDate":"2026-12-20","psa10Jpy":95000},
         {"apparelId":871070,"code":"OP13-028","name":"샹크스","nameJp":"シャンクス","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP13-028_p2.webp","singleJpy":18000,"singleDate":"2026-12-18","psa10Jpy":41000},
         {"apparelId":871073,"code":"EB04-007","name":"롤로노아 조로","nameJp":"ロロノア・ゾロ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/EB04-007_p2.webp","singleJpy":16500,"singleDate":"2026-12-19","psa10Jpy":41000}
       ],
       "counts": {"manga":4,"sp":8,"parallel":34},
-      "box": {"basis":"listing","priceUsd":56,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":55,"date":"2026-12-20"}
     },
     "OP18": {
       "hitCards": [
-        {"apparelId":937300,"code":"OP18-065","name":"軍子宮","nameJp":"軍子宮","version":"슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-065_p2.webp","singleJpy":239000,"singleDate":"2026-12-17","psa10Jpy":300000},
-        {"apparelId":937302,"code":"OP18-031","name":"니코 로빈","nameJp":"ニコ・ロビン","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP18-031_p2.webp","singleJpy":75963,"singleDate":"2026-12-18","psa10Jpy":127000},
+        {"apparelId":937300,"code":"OP18-065","name":"軍子宮","nameJp":"軍子宮","version":"슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-065_p2.webp","singleJpy":239000,"singleDate":"2026-12-17","psa10Jpy":295000},
+        {"apparelId":937302,"code":"OP18-031","name":"니코 로빈","nameJp":"ニコ・ロビン","version":"SR 망가","image":"https://cards.optcgkorea.com/cards/JP/OP18-031_p2.webp","singleJpy":74250,"singleDate":"2026-12-20","psa10Jpy":122000},
         {"apparelId":937305,"code":"OP18-119","name":"シャムロック聖","nameJp":"シャムロック聖","version":"SEC 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-119_p2.webp","singleJpy":60000,"singleDate":"2026-12-19","psa10Jpy":119000},
-        {"apparelId":938657,"code":"OP18-060","name":"軍子宮","nameJp":"軍子宮","version":"리더 슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-060_p2.webp","singleJpy":51700,"singleDate":"2026-12-18","psa10Jpy":89663},
+        {"apparelId":938657,"code":"OP18-060","name":"軍子宮","nameJp":"軍子宮","version":"리더 슈퍼 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-060_p2.webp","singleJpy":51700,"singleDate":"2026-12-18","psa10Jpy":84999},
         {"apparelId":937304,"code":"OP17-119","name":"ロキ","nameJp":"ロキ","version":"SEC","image":"https://cards.optcgkorea.com/cards/JP/OP17-119_p3.webp","singleJpy":33000,"singleDate":"2026-12-14","psa10Jpy":108000},
         {"apparelId":937306,"code":"OP18-096","name":"呼ぶぞ","nameJp":"呼ぶぞ","version":"R 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-096_p1.webp","singleJpy":11600,"singleDate":"2026-12-19","psa10Jpy":null},
         {"apparelId":938650,"code":"OP18-084","name":"軍子宮","nameJp":"軍子宮","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP18-084_p2.webp","singleJpy":11000,"singleDate":"2026-12-18","psa10Jpy":null},
-        {"apparelId":938672,"code":"OP13-012","name":"네펠타리 비비","nameJp":"ネフェルタリ・ビビ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP13-012_p2.webp","singleJpy":7777,"singleDate":"2026-12-19","psa10Jpy":null},
-        {"apparelId":938670,"code":"OP17-040","name":"에드워드 뉴게이트","nameJp":"エドワード・ニューゲート","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP17-040_p1.webp","singleJpy":6900,"singleDate":"2026-12-16","psa10Jpy":null},
-        {"apparelId":937301,"code":"OP18-060","name":"軍子宮","nameJp":"軍子宮","version":"리더 패러렐","image":"https://cards.optcgkorea.com/cards/JP/OP18-060_p1.webp","singleJpy":4400,"singleDate":"2026-12-18","psa10Jpy":null}
+        {"apparelId":938672,"code":"OP13-012","name":"네펠타리 비비","nameJp":"ネフェルタリ・ビビ","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP13-012_p2.webp","singleJpy":7139,"singleDate":"2026-12-19","psa10Jpy":null},
+        {"apparelId":938670,"code":"OP17-040","name":"에드워드 뉴게이트","nameJp":"エドワード・ニューゲート","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP17-040_p1.webp","singleJpy":6625,"singleDate":"2026-12-19","psa10Jpy":null},
+        {"apparelId":938643,"code":"ST24-004","name":"로 & 베포","nameJp":"ロー＆ベポ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/ST24-004_p1.webp","singleJpy":4268,"singleDate":"2026-12-20","psa10Jpy":null}
       ],
       "counts": {"manga":1,"sp":6,"parallel":28},
-      "box": {"basis":"listing","priceUsd":38,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":40,"date":"2026-12-20"}
     },
     "PRB01": {
       "hitCards": [
@@ -385,23 +385,23 @@
         {"apparelId":328512,"code":"OP04-056","name":"고무고무 레드 로크","nameJp":"ゴムゴムの業火拳銃","version":"R 패러렐","image":null,"singleJpy":3000,"singleDate":"2026-07-25","psa10Jpy":10000}
       ],
       "counts": {"manga":4,"sp":0,"parallel":39},
-      "box": {"basis":"listing","priceUsd":117,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":119,"date":"2026-12-20"}
     },
     "PRB02": {
       "hitCards": [
         {"apparelId":653291,"code":"OP06-119","name":"상디","nameJp":"サンジ","version":"SEC 망가","image":"https://cards.optcgkorea.com/cards/JP/OP06-119_p3.webp","singleJpy":122000,"singleDate":"2026-12-16","psa10Jpy":189000},
         {"apparelId":656322,"code":"OP09-078","name":"고무고무 기간트","nameJp":"ゴムゴムの巨人","version":"R 패러렐","image":null,"singleJpy":32000,"singleDate":"2026-12-12","psa10Jpy":49799},
-        {"apparelId":656303,"code":"EB02-061","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC SP","image":"https://cards.optcgkorea.com/cards/JP/EB02-061_p3.webp","singleJpy":21000,"singleDate":"2026-11-27","psa10Jpy":26000},
+        {"apparelId":656303,"code":"EB02-061","name":"몽키 D. 루피","nameJp":"モンキー・Ｄ・ルフィ","version":"SEC SP","image":"https://cards.optcgkorea.com/cards/JP/EB02-061_p3.webp","singleJpy":21000,"singleDate":"2026-11-27","psa10Jpy":25500},
         {"apparelId":656320,"code":"OP09-057","name":"크로스 길드","nameJp":"クロスギルド","version":"R 패러렐","image":null,"singleJpy":17777,"singleDate":"2026-11-18","psa10Jpy":26900},
         {"apparelId":656310,"code":"OP06-007","name":"샹크스","nameJp":"シャンクス","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP06-007_p2.webp","singleJpy":14000,"singleDate":"2026-11-07","psa10Jpy":17000},
         {"apparelId":656318,"code":"OP09-020","name":"덤벼라…!!! 우리가 상대를 해주마!!!","nameJp":"来い…!!!おれ達が相手をしてやる!!!","version":"R 패러렐","image":null,"singleJpy":13000,"singleDate":"2026-12-01","psa10Jpy":30000},
-        {"apparelId":656324,"code":"OP09-096","name":"나의 시대다!!!!","nameJp":"おれの時代だァ!!!!","version":"R 패러렐","image":null,"singleJpy":12000,"singleDate":"2026-09-08","psa10Jpy":17800},
+        {"apparelId":656324,"code":"OP09-096","name":"나의 시대다!!!!","nameJp":"おれの時代だァ!!!!","version":"R 패러렐","image":null,"singleJpy":12000,"singleDate":"2026-09-08","psa10Jpy":17700},
         {"apparelId":656308,"code":"OP05-091","name":"레베카","nameJp":"レベッカ","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP05-091_p4.webp","singleJpy":7500,"singleDate":"2026-11-17","psa10Jpy":14500},
         {"apparelId":656316,"code":"OP08-023","name":"캐럿","nameJp":"キャロット","version":"SR SP","image":"https://cards.optcgkorea.com/cards/JP/OP08-023_p2.webp","singleJpy":4500,"singleDate":"2026-10-09","psa10Jpy":10000},
         {"apparelId":656311,"code":"OP06-047","name":"샬롯 푸딩","nameJp":"シャーロット・プリン","version":"R SP","image":"https://cards.optcgkorea.com/cards/JP/OP06-047_p3.webp","singleJpy":4340,"singleDate":"2026-09-11","psa10Jpy":13000}
       ],
       "counts": {"manga":1,"sp":6,"parallel":30},
-      "box": {"basis":"listing","priceUsd":62,"date":"2026-12-19"}
+      "box": {"basis":"listing","priceUsd":62,"date":"2026-12-20"}
     }
   }
 }
