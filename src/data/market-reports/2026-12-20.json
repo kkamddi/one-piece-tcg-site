@@ -1,0 +1,1040 @@
+{
+  "id": "2026-12-20",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "prevStart": "2026-12-07",
+  "prevEnd": "2026-12-13",
+  "generatedAt": "2026-12-21T10:44:46.473Z",
+  "krwPerJpy": 8.3285,
+  "totals": {
+    "a": {
+      "trades": 710,
+      "prevTrades": 734,
+      "value": 13501712,
+      "prevValue": 13795750,
+      "products": 229,
+      "prevProducts": 231
+    },
+    "psa10": {
+      "trades": 2312,
+      "prevTrades": 2776,
+      "value": 114707404,
+      "prevValue": 115400798,
+      "products": 590,
+      "prevProducts": 617
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-12-07",
+      "psa10": 524,
+      "a": 114
+    },
+    {
+      "date": "2026-12-08",
+      "psa10": 359,
+      "a": 99
+    },
+    {
+      "date": "2026-12-09",
+      "psa10": 382,
+      "a": 102
+    },
+    {
+      "date": "2026-12-10",
+      "psa10": 349,
+      "a": 82
+    },
+    {
+      "date": "2026-12-11",
+      "psa10": 415,
+      "a": 104
+    },
+    {
+      "date": "2026-12-12",
+      "psa10": 386,
+      "a": 111
+    },
+    {
+      "date": "2026-12-13",
+      "psa10": 361,
+      "a": 122
+    },
+    {
+      "date": "2026-12-14",
+      "psa10": 349,
+      "a": 86
+    },
+    {
+      "date": "2026-12-15",
+      "psa10": 353,
+      "a": 124
+    },
+    {
+      "date": "2026-12-16",
+      "psa10": 326,
+      "a": 88
+    },
+    {
+      "date": "2026-12-17",
+      "psa10": 435,
+      "a": 74
+    },
+    {
+      "date": "2026-12-18",
+      "psa10": 326,
+      "a": 98
+    },
+    {
+      "date": "2026-12-19",
+      "psa10": 279,
+      "a": 120
+    },
+    {
+      "date": "2026-12-20",
+      "psa10": 244,
+      "a": 120
+    }
+  ],
+  "movers": {
+    "psa10": {
+      "gainers": [
+        {
+          "apparelId": 816214,
+          "condition": "psa10",
+          "code": "EB02-003",
+          "label": "토니토니 쵸파 EB02-003 (프로모)",
+          "set": "EB02",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0501-EB02-003-ot.webp?size=m",
+          "price": 7996,
+          "prevPrice": 4264,
+          "trades": 28,
+          "prevTrades": 18,
+          "change": 87.5
+        },
+        {
+          "apparelId": 751303,
+          "condition": "psa10",
+          "code": "EB04-044",
+          "label": "코비 EB04-044 (망가)",
+          "set": "EB04",
+          "cardId": "JP::EB04-044_p2",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260202091341-0.webp?size=m",
+          "price": 113629,
+          "prevPrice": 92650,
+          "trades": 3,
+          "prevTrades": 3,
+          "change": 22.6
+        },
+        {
+          "apparelId": 520532,
+          "condition": "psa10",
+          "code": "EB01-057",
+          "label": "시라호시 EB01-057",
+          "set": "EB01",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250301022214-0.webp?size=m",
+          "price": 21840,
+          "prevPrice": 18016,
+          "trades": 5,
+          "prevTrades": 12,
+          "change": 21.2
+        },
+        {
+          "apparelId": 349419,
+          "condition": "psa10",
+          "code": "OP09-004",
+          "label": "샹크스 OP09-004 (수배서)",
+          "set": "OP09",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240830021604-0.webp?size=m",
+          "price": 33312,
+          "prevPrice": 27660,
+          "trades": 8,
+          "prevTrades": 7,
+          "change": 20.4
+        },
+        {
+          "apparelId": 714196,
+          "condition": "psa10",
+          "code": "OP08-106",
+          "label": "나미 OP08-106",
+          "set": "OP08",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-10-20-04-of.webp?size=m",
+          "price": 11988,
+          "prevPrice": 10041,
+          "trades": 8,
+          "prevTrades": 22,
+          "change": 19.4
+        },
+        {
+          "apparelId": 349418,
+          "condition": "psa10",
+          "code": "OP09-004",
+          "label": "샹크스 OP09-004 (망가)",
+          "set": "OP09",
+          "cardId": "JP::OP09-004_p2",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240830015116-0.webp?size=m",
+          "price": 230000,
+          "prevPrice": 193750,
+          "trades": 3,
+          "prevTrades": 4,
+          "change": 18.7
+        },
+        {
+          "apparelId": 764638,
+          "condition": "psa10",
+          "code": "P-105",
+          "label": "사보 P-105",
+          "set": "프로모·기타",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0217-P-105-of.webp?size=m",
+          "price": 9999,
+          "prevPrice": 8680,
+          "trades": 3,
+          "prevTrades": 5,
+          "change": 15.2
+        },
+        {
+          "apparelId": 728155,
+          "condition": "psa10",
+          "code": "OP14-112",
+          "label": "보아 행콕 OP14-112 (패러렐)",
+          "set": "OP14",
+          "cardId": "JP::OP14-112_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-11-17-031-ot.webp?size=m",
+          "price": 12976,
+          "prevPrice": 11490,
+          "trades": 9,
+          "prevTrades": 8,
+          "change": 12.9
+        },
+        {
+          "apparelId": 588837,
+          "condition": "psa10",
+          "code": "OP12-014",
+          "label": "보아 행콕 OP12-014 (패러렐)",
+          "set": "OP12",
+          "cardId": "JP::OP12-014_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250531014033-7.webp?size=m",
+          "price": 9355,
+          "prevPrice": 8345,
+          "trades": 11,
+          "prevTrades": 9,
+          "change": 12.1
+        },
+        {
+          "apparelId": 126134,
+          "condition": "psa10",
+          "code": "OP04-083",
+          "label": "사보 OP04-083 (망가)",
+          "set": "OP04",
+          "cardId": "JP::OP04-083_p2",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260126091431-0.webp?size=m",
+          "price": 102220,
+          "prevPrice": 91800,
+          "trades": 4,
+          "prevTrades": 5,
+          "change": 11.4
+        }
+      ],
+      "losers": [
+        {
+          "apparelId": 871068,
+          "condition": "psa10",
+          "code": "OP17-112",
+          "label": "Charlotte Linlin OP17-112 (망가)",
+          "set": "OP17",
+          "cardId": "JP::OP17-112_p2",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/7175c49c-a7bd-4273-8bbf-8b164893e858.webp?size=m",
+          "price": 106796,
+          "prevPrice": 167000,
+          "trades": 5,
+          "prevTrades": 4,
+          "change": -36.1
+        },
+        {
+          "apparelId": 158329,
+          "condition": "psa10",
+          "code": "OP06-022",
+          "label": "야마토 OP06-022 (패러렐)",
+          "set": "OP06",
+          "cardId": "JP::OP06-022_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20231124035043-0.webp?size=m",
+          "price": 8296,
+          "prevPrice": 11866,
+          "trades": 3,
+          "prevTrades": 3,
+          "change": -30.1
+        },
+        {
+          "apparelId": 763301,
+          "condition": "psa10",
+          "code": "OP13-001",
+          "label": "몽키 D. 루피 OP13-001 (프로모)",
+          "set": "OP13",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260214025836-0.webp?size=m",
+          "price": 4329,
+          "prevPrice": 5908,
+          "trades": 7,
+          "prevTrades": 21,
+          "change": -26.7
+        },
+        {
+          "apparelId": 937300,
+          "condition": "psa10",
+          "code": "OP18-065",
+          "label": "Saint Gunko OP18-065 (망가)",
+          "set": "OP18",
+          "cardId": "JP::OP18-065_p2",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/1d7fef4e-8edc-469c-a8d9-2cf72d62c5d2.webp?size=m",
+          "price": 308000,
+          "prevPrice": 411250,
+          "trades": 5,
+          "prevTrades": 4,
+          "change": -25.1
+        },
+        {
+          "apparelId": 871069,
+          "condition": "psa10",
+          "code": "ST31-004",
+          "label": "Monkey.D.Luffy ST31-004",
+          "set": "ST31",
+          "cardId": "JP::ST31-004_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/44c94c84-2d08-47a8-85fe-9dbc0c2c1e35.webp?size=m",
+          "price": 96771,
+          "prevPrice": 127982,
+          "trades": 20,
+          "prevTrades": 11,
+          "change": -24.4
+        },
+        {
+          "apparelId": 94915,
+          "condition": "psa10",
+          "code": "OP01-001",
+          "label": "롤로노아 조로 OP01-001 (패러렐 · 기념판)",
+          "set": "OP01",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20220830083510-0.webp?size=m",
+          "price": 5077,
+          "prevPrice": 6487,
+          "trades": 18,
+          "prevTrades": 16,
+          "change": -21.7
+        },
+        {
+          "apparelId": 887699,
+          "condition": "psa10",
+          "code": "ST30-012",
+          "label": "Monkey.D.Luffy ST30-012 (프로모)",
+          "set": "ST30",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-09-03-OP007-of.webp?size=m",
+          "price": 161666,
+          "prevPrice": 203667,
+          "trades": 3,
+          "prevTrades": 9,
+          "change": -20.6
+        },
+        {
+          "apparelId": 911903,
+          "condition": "psa10",
+          "code": "EB05-010",
+          "label": "Nico Robin EB05-010 (망가)",
+          "set": "EB05",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-10-05-EB05-010SP-of.webp?size=m",
+          "price": 112100,
+          "prevPrice": 140567,
+          "trades": 10,
+          "prevTrades": 12,
+          "change": -20.3
+        },
+        {
+          "apparelId": 349474,
+          "condition": "psa10",
+          "code": "OP09-119",
+          "label": "몽키 D. 루피 OP09-119 (패러렐)",
+          "set": "OP09",
+          "cardId": "JP::OP09-119_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20240829084531-28.webp?size=m",
+          "price": 4380,
+          "prevPrice": 5465,
+          "trades": 5,
+          "prevTrades": 4,
+          "change": -19.9
+        },
+        {
+          "apparelId": 735753,
+          "condition": "psa10",
+          "code": "P-106",
+          "label": "Monkey.D.Luffy P-106 (프로모)",
+          "set": "프로모·기타",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-12-04-007-of.webp?size=m",
+          "price": 4155,
+          "prevPrice": 5110,
+          "trades": 41,
+          "prevTrades": 29,
+          "change": -18.7
+        }
+      ]
+    },
+    "a": {
+      "gainers": [
+        {
+          "apparelId": 938663,
+          "condition": "a",
+          "code": "OP18-031",
+          "label": "Nico Robin OP18-031 (패러렐)",
+          "set": "OP18",
+          "cardId": "JP::OP18-031_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/1701642c-c40f-4d29-9cef-5638dcbae52e.webp?size=m",
+          "price": 2558,
+          "prevPrice": 1877,
+          "trades": 4,
+          "prevTrades": 7,
+          "change": 36.3
+        },
+        {
+          "apparelId": 108050,
+          "condition": "a",
+          "code": "P-033",
+          "label": "몽키 D. 루피 P-033",
+          "set": "프로모·기타",
+          "cardId": "JP::P-033",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20230124031016-0.webp?size=m",
+          "price": 8916,
+          "prevPrice": 7827,
+          "trades": 5,
+          "prevTrades": 3,
+          "change": 13.9
+        },
+        {
+          "apparelId": 938661,
+          "condition": "a",
+          "code": "OP18-041",
+          "label": "Ms. All Sunday OP18-041 (패러렐)",
+          "set": "OP18",
+          "cardId": "JP::OP18-041_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/cc5c2396-c3f9-4a9f-b43b-a655e59cd496.webp?size=m",
+          "price": 2266,
+          "prevPrice": 2041,
+          "trades": 3,
+          "prevTrades": 6,
+          "change": 11
+        },
+        {
+          "apparelId": 911911,
+          "condition": "a",
+          "code": "EB05-031",
+          "label": "Vinsmoke Reiju EB05-031",
+          "set": "EB05",
+          "cardId": "JP::EB05-031_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/57595efc-d56f-47ff-888c-c2383ded6b4d.webp?size=m",
+          "price": 15143,
+          "prevPrice": 13955,
+          "trades": 6,
+          "prevTrades": 6,
+          "change": 8.5
+        },
+        {
+          "apparelId": 854164,
+          "condition": "a",
+          "code": "EB03-054",
+          "label": "니코 로빈 EB03-054 (프로모)",
+          "set": "EB03",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/5359b58b-4ebf-42d6-9f50-eb3dd8a784b3.webp?size=m",
+          "price": 1322,
+          "prevPrice": 1224,
+          "trades": 9,
+          "prevTrades": 6,
+          "change": 8
+        }
+      ],
+      "losers": [
+        {
+          "apparelId": 949124,
+          "condition": "a",
+          "code": "ST29-001",
+          "label": "몽키 D. 루피 ST29-001 (프로모)",
+          "set": "ST29",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/d7038d0a-2ede-4e33-973f-cea7380e7a31.webp?size=m",
+          "price": 1157,
+          "prevPrice": 1680,
+          "trades": 48,
+          "prevTrades": 44,
+          "change": -31.1
+        },
+        {
+          "apparelId": 860466,
+          "condition": "a",
+          "code": "P-154",
+          "label": "Monkey.D.Luffy P-154 (프로모)",
+          "set": "프로모·기타",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/45353938-3883-4d67-9493-01cf4504483b.webp?size=m",
+          "price": 1036,
+          "prevPrice": 1367,
+          "trades": 8,
+          "prevTrades": 3,
+          "change": -24.2
+        },
+        {
+          "apparelId": 938643,
+          "condition": "a",
+          "code": "ST24-004",
+          "label": "로 & 베포 ST24-004",
+          "set": "ST24",
+          "cardId": "JP::ST24-004_p1",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/7bf682f5-f636-4e73-974c-4f2ac60e1171.webp?size=m",
+          "price": 4067,
+          "prevPrice": 5148,
+          "trades": 4,
+          "prevTrades": 3,
+          "change": -21
+        },
+        {
+          "apparelId": 937305,
+          "condition": "a",
+          "code": "OP18-119",
+          "label": "Saint Shamrock OP18-119 (패러렐)",
+          "set": "OP18",
+          "cardId": "JP::OP18-119_p2",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/549d6d75-895a-4746-8cf4-96fc61653ac2.webp?size=m",
+          "price": 61143,
+          "prevPrice": 76000,
+          "trades": 7,
+          "prevTrades": 3,
+          "change": -19.5
+        },
+        {
+          "apparelId": 854160,
+          "condition": "a",
+          "code": "ST129-008",
+          "label": "Nami ST129-008 (프로모)",
+          "set": "ST129",
+          "cardId": "",
+          "locale": "JP",
+          "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/ddb4f08d-d9fa-4b04-9dfa-d89cc425e286.webp?size=m",
+          "price": 1544,
+          "prevPrice": 1839,
+          "trades": 27,
+          "prevTrades": 9,
+          "change": -16
+        }
+      ]
+    }
+  },
+  "mostTraded": {
+    "psa10": [
+      {
+        "apparelId": 735753,
+        "condition": "psa10",
+        "code": "P-106",
+        "label": "Monkey.D.Luffy P-106 (프로모)",
+        "set": "프로모·기타",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2025-12-04-007-of.webp?size=m",
+        "price": 4155,
+        "prevPrice": 5110,
+        "trades": 41,
+        "prevTrades": 29
+      },
+      {
+        "apparelId": 706813,
+        "condition": "psa10",
+        "code": "ST21-014",
+        "label": "몽키 D. 루피 ST21-014 (프로모)",
+        "set": "ST21",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20251005093907-0.webp?size=m",
+        "price": 21592,
+        "prevPrice": 22210,
+        "trades": 39,
+        "prevTrades": 38
+      },
+      {
+        "apparelId": 793173,
+        "condition": "psa10",
+        "code": "ST30-001",
+        "label": "Luffy & Ace ST30-001",
+        "set": "ST30",
+        "cardId": "JP::ST30-001",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/219cdd1c-d5bd-4ff4-a0d5-4ae29b370d99.webp?size=m",
+        "price": 3960,
+        "prevPrice": 4588,
+        "trades": 36,
+        "prevTrades": 53
+      },
+      {
+        "apparelId": 328579,
+        "condition": "psa10",
+        "code": "OP05-119",
+        "label": "몽키 D. 루피 OP05-119",
+        "set": "OP05",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260126083744-0.webp?size=m",
+        "price": 3150,
+        "prevPrice": 3682,
+        "trades": 36,
+        "prevTrades": 22
+      },
+      {
+        "apparelId": 503450,
+        "condition": "psa10",
+        "code": "EB02-061",
+        "label": "몽키 D. 루피 EB02-061",
+        "set": "EB02",
+        "cardId": "JP::EB02-061",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250122090034-10.webp?size=m",
+        "price": 2929,
+        "prevPrice": 3246,
+        "trades": 30,
+        "prevTrades": 13
+      },
+      {
+        "apparelId": 816214,
+        "condition": "psa10",
+        "code": "EB02-003",
+        "label": "토니토니 쵸파 EB02-003 (프로모)",
+        "set": "EB02",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0501-EB02-003-ot.webp?size=m",
+        "price": 7996,
+        "prevPrice": 4264,
+        "trades": 28,
+        "prevTrades": 18
+      },
+      {
+        "apparelId": 937302,
+        "condition": "psa10",
+        "code": "OP18-031",
+        "label": "Nico Robin OP18-031 (망가)",
+        "set": "OP18",
+        "cardId": "JP::OP18-031_p2",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/f935dee4-55e9-469c-8d51-096abb2cb678.webp?size=m",
+        "price": 128831,
+        "prevPrice": 145231,
+        "trades": 26,
+        "prevTrades": 12
+      },
+      {
+        "apparelId": 686000,
+        "condition": "psa10",
+        "code": "P-110",
+        "label": "Monkey.D.Luffy P-110",
+        "set": "프로모·기타",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250828112538-0.webp?size=m",
+        "price": 17401,
+        "prevPrice": 18386,
+        "trades": 26,
+        "prevTrades": 21
+      },
+      {
+        "apparelId": 709874,
+        "condition": "psa10",
+        "code": "P-106",
+        "label": "Monkey.D.Luffy P-106 (프로모)",
+        "set": "프로모·기타",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-PM-2025P-106-of.webp?size=m",
+        "price": 2677,
+        "prevPrice": 3199,
+        "trades": 26,
+        "prevTrades": 22
+      },
+      {
+        "apparelId": 755033,
+        "condition": "psa10",
+        "code": "EB04-061",
+        "label": "몽키 D. 루피 EB04-061",
+        "set": "EB04",
+        "cardId": "JP::EB04-061",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260130070837-0.webp?size=m",
+        "price": 3295,
+        "prevPrice": 3930,
+        "trades": 25,
+        "prevTrades": 34
+      }
+    ],
+    "a": [
+      {
+        "apparelId": 949124,
+        "condition": "a",
+        "code": "ST29-001",
+        "label": "몽키 D. 루피 ST29-001 (프로모)",
+        "set": "ST29",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/d7038d0a-2ede-4e33-973f-cea7380e7a31.webp?size=m",
+        "price": 1157,
+        "prevPrice": 1680,
+        "trades": 48,
+        "prevTrades": 44
+      },
+      {
+        "apparelId": 854160,
+        "condition": "a",
+        "code": "ST129-008",
+        "label": "Nami ST129-008 (프로모)",
+        "set": "ST129",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/ddb4f08d-d9fa-4b04-9dfa-d89cc425e286.webp?size=m",
+        "price": 1544,
+        "prevPrice": 1839,
+        "trades": 27,
+        "prevTrades": 9
+      },
+      {
+        "apparelId": 962444,
+        "condition": "a",
+        "code": "ST37-001",
+        "label": "Monkey.D.Luffy ST37-001 (패러렐)",
+        "set": "ST37",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/096d6ab6-1594-4865-a722-ef1aa51c4f1f.webp?size=m",
+        "price": 20763,
+        "prevPrice": null,
+        "trades": 25,
+        "prevTrades": 0
+      },
+      {
+        "apparelId": 936594,
+        "condition": "a",
+        "code": "P-161",
+        "label": "Monkey.D.Luffy P-161",
+        "set": "프로모·기타",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/64cb748b-dc75-4ead-b02a-76dfc7c60f2c.webp?size=m",
+        "price": 6007,
+        "prevPrice": 6568,
+        "trades": 22,
+        "prevTrades": 58
+      },
+      {
+        "apparelId": 854158,
+        "condition": "a",
+        "code": "OP16-095",
+        "label": "Monkey.D.Luffy OP16-095 (프로모)",
+        "set": "OP16",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/a96b0a08-728c-4758-bcec-c7fbd4736f6b.webp?size=m",
+        "price": 3408,
+        "prevPrice": 3357,
+        "trades": 21,
+        "prevTrades": 22
+      },
+      {
+        "apparelId": 962445,
+        "condition": "a",
+        "code": "ST38-001",
+        "label": "Mr.0 ST38-001 (패러렐)",
+        "set": "ST38",
+        "cardId": "",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/d8f75be7-bd8b-4c7d-b530-69da8fe49a59.webp?size=m",
+        "price": 16035,
+        "prevPrice": null,
+        "trades": 14,
+        "prevTrades": 0
+      },
+      {
+        "apparelId": 938670,
+        "condition": "a",
+        "code": "OP17-040",
+        "label": "Edward.Newgate OP17-040",
+        "set": "OP17",
+        "cardId": "JP::OP17-040_p1",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/96906f1e-6587-4d2b-9313-1c9f2d804cce.webp?size=m",
+        "price": 6764,
+        "prevPrice": 6922,
+        "trades": 14,
+        "prevTrades": 9
+      },
+      {
+        "apparelId": 945351,
+        "condition": "a",
+        "code": "OP18-119",
+        "label": "Saint Shamrock OP18-119",
+        "set": "OP18",
+        "cardId": "JP::OP18-119",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/1ff5d79b-0d41-4743-8917-3ca652de1a45.webp?size=m",
+        "price": 1206,
+        "prevPrice": 1206,
+        "trades": 14,
+        "prevTrades": 8
+      },
+      {
+        "apparelId": 937302,
+        "condition": "a",
+        "code": "OP18-031",
+        "label": "Nico Robin OP18-031 (망가)",
+        "set": "OP18",
+        "cardId": "JP::OP18-031_p2",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/f935dee4-55e9-469c-8d51-096abb2cb678.webp?size=m",
+        "price": 77633,
+        "prevPrice": 86456,
+        "trades": 12,
+        "prevTrades": 14
+      },
+      {
+        "apparelId": 871069,
+        "condition": "a",
+        "code": "ST31-004",
+        "label": "Monkey.D.Luffy ST31-004",
+        "set": "ST31",
+        "cardId": "JP::ST31-004_p1",
+        "locale": "JP",
+        "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/44c94c84-2d08-47a8-85fe-9dbc0c2c1e35.webp?size=m",
+        "price": 49606,
+        "prevPrice": 51000,
+        "trades": 11,
+        "prevTrades": 9
+      }
+    ]
+  },
+  "topPrice": [
+    {
+      "apparelId": 864497,
+      "condition": "psa10",
+      "code": "OP11-040",
+      "label": "몽키 D. 루피 OP11-040 (프로모)",
+      "set": "OP11",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-07-22-OP11-040-of.webp?size=m",
+      "price": 7200000,
+      "prevPrice": null,
+      "trades": 1,
+      "prevTrades": 0
+    },
+    {
+      "apparelId": 891285,
+      "condition": "psa10",
+      "code": "OP15-039",
+      "label": "레베카 OP15-039 (프로모)",
+      "set": "OP15",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-09-07-OP015-of.webp?size=m",
+      "price": 2000000,
+      "prevPrice": null,
+      "trades": 1,
+      "prevTrades": 0
+    },
+    {
+      "apparelId": 864498,
+      "condition": "psa10",
+      "code": "OP13-002",
+      "label": "포트거스 D. 에이스 OP13-002 (프로모)",
+      "set": "OP13",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-07-22-OP13-002-of.webp?size=m",
+      "price": 1980000,
+      "prevPrice": 2280000,
+      "trades": 1,
+      "prevTrades": 1
+    },
+    {
+      "apparelId": 515455,
+      "condition": "psa10",
+      "code": "OP05-119",
+      "label": "몽키 D. 루피 OP05-119 (금색 배경 · 기념판)",
+      "set": "OP05",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250301022214-2.webp?size=m",
+      "price": 1685000,
+      "prevPrice": 1720000,
+      "trades": 2,
+      "prevTrades": 1
+    },
+    {
+      "apparelId": 766293,
+      "condition": "psa10",
+      "code": "OP14-112",
+      "label": "보아 행콕 OP14-112 (프로모)",
+      "set": "OP14",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-OP-TCG-2026-0220-BCGF-001-of.webp?size=m",
+      "price": 1600000,
+      "prevPrice": null,
+      "trades": 1,
+      "prevTrades": 0
+    }
+  ],
+  "series": [
+    {
+      "set": "프로모·기타",
+      "trades": 505
+    },
+    {
+      "set": "OP18",
+      "trades": 176
+    },
+    {
+      "set": "OP13",
+      "trades": 165
+    },
+    {
+      "set": "OP09",
+      "trades": 135
+    },
+    {
+      "set": "OP01",
+      "trades": 134
+    },
+    {
+      "set": "EB02",
+      "trades": 113
+    },
+    {
+      "set": "OP16",
+      "trades": 110
+    },
+    {
+      "set": "OP05",
+      "trades": 107
+    }
+  ],
+  "boxes": [
+    {
+      "apparelId": 924232,
+      "code": "OPC-TCG-OP-18",
+      "name": "ONE PIECE Card Game Booster Pack \"DOMINANCE OF GOD\" Box",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/9990e654-f0bc-4be4-8fb8-037585141a87.webp?size=l",
+      "price": 6460,
+      "prevPrice": 6475,
+      "change": -0.2
+    },
+    {
+      "apparelId": 910479,
+      "code": "OPC-TCG-EB-05",
+      "name": "ONE PIECE Card Game Extra Booster \"Heroines Edition Vol.2\" Box",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/946f3236-1a32-4c20-bdaa-7a9484dde258.webp?size=l",
+      "price": 8721,
+      "prevPrice": 8903,
+      "change": -2
+    },
+    {
+      "apparelId": 864495,
+      "code": "OPC-TCG-OP-17",
+      "name": "ONE PIECE Card Game Booster Pack \"THE WORLD’S STRONGEST WARRIORS\" Box",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/067ebb9d-ffc2-49c7-9abc-3eb7eb863388.webp?size=l",
+      "price": 8721,
+      "prevPrice": 8903,
+      "change": -2
+    },
+    {
+      "apparelId": 816932,
+      "code": "OP-16",
+      "name": "ONE PIECE Card Game Booster Pack THE TIME OF BATTLE Box",
+      "imageUrl": "https://cards.optcgkorea.com/series/OP-16.webp",
+      "price": 7106,
+      "prevPrice": 7608,
+      "change": -6.6
+    },
+    {
+      "apparelId": 755998,
+      "code": "OP-15",
+      "name": "ONE PIECE Card Game Booster Pack \"Adventure on KAMI's Island\" Box",
+      "imageUrl": "https://cards.optcgkorea.com/series/OP-15.webp",
+      "price": 7268,
+      "prevPrice": 7446,
+      "change": -2.4
+    },
+    {
+      "apparelId": 751287,
+      "code": "EB-04",
+      "name": "ONE PIECE Card Game Extra Booster \"EGGHEAD CRISIS\" Box",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260130074117-0.webp?size=l",
+      "price": 10821,
+      "prevPrice": 11816,
+      "change": -8.4
+    },
+    {
+      "apparelId": 725356,
+      "code": "OP-14",
+      "name": "ONE PIECE Card Game Booster Pack \"THE AZURE SEA'S SEVEN\" Box",
+      "imageUrl": "https://cards.optcgkorea.com/series/OP-14.webp",
+      "price": 8398,
+      "prevPrice": 8903,
+      "change": -5.7
+    },
+    {
+      "apparelId": 691521,
+      "code": "EB-03",
+      "name": "ONE PIECE Card Game Extra Booster \"ONE PIECE Heroines edition\" Box",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20251022082902-1.webp?size=l",
+      "price": 12759,
+      "prevPrice": 11654,
+      "change": 9.5
+    }
+  ],
+  "boxSnapshot": {
+    "691521": 12759,
+    "725356": 8398,
+    "751287": 10821,
+    "755998": 7268,
+    "816932": 7106,
+    "864495": 8721,
+    "910479": 8721,
+    "924232": 6460
+  },
+  "notes": []
+}
