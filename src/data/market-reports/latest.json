@@ -1,30 +1,62 @@
 {
-  "id": "2026-12-20",
-  "weekStart": "2026-12-14",
-  "weekEnd": "2026-12-20",
-  "title": "원피스카드 주간 시세 리포트 (12월 14일~12월 20일)",
-  "krwPerJpy": 8.3285,
+  "id": "2026-12-27",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-27",
+  "title": "원피스카드 주간 시세 리포트 (12월 21일~12월 27일)",
+  "krwPerJpy": 8.2416,
   "kpis": [
     {
       "key": "psa10",
       "label": "PSA10 거래",
-      "value": "2,312건",
-      "change": -16.7
+      "value": "2,548건",
+      "change": 11.2
     },
     {
       "key": "a",
       "label": "Single 거래",
-      "value": "710건",
-      "change": -3.3
+      "value": "584건",
+      "change": -8.6
     },
     {
       "key": "value",
       "label": "총 거래액",
-      "value": "₩10.7억",
-      "change": -0.8
+      "value": "₩9.7억",
+      "change": -6.6
     }
   ],
   "gainers": [
+    {
+      "label": "롤로노아 조로 OP01-001 (패러렐)",
+      "code": "OP01-001",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20221121015111-0.webp?size=m",
+      "apparelId": 104428,
+      "price": 86500,
+      "change": 104
+    },
+    {
+      "label": "오나미(나미) ST18-002 (프로모)",
+      "code": "ST18-002",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-ST18-002-20250228-of.webp?size=m",
+      "apparelId": 537530,
+      "price": 27080,
+      "change": 25.4
+    },
+    {
+      "label": "Monkey.D.Luffy ST30-012 (프로모)",
+      "code": "ST30-012",
+      "cardId": "",
+      "locale": "JP",
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-09-03-OP007-of.webp?size=m",
+      "apparelId": 887699,
+      "price": 196333,
+      "change": 21.4
+    }
+  ],
+  "losers": [
     {
       "label": "토니토니 쵸파 EB02-003 (프로모)",
       "code": "EB02-003",
@@ -32,60 +64,28 @@
       "locale": "JP",
       "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-0501-EB02-003-ot.webp?size=m",
       "apparelId": 816214,
-      "price": 7996,
-      "change": 87.5
+      "price": 3755,
+      "change": -53
     },
     {
-      "label": "코비 EB04-044 (망가)",
-      "code": "EB04-044",
-      "cardId": "JP::EB04-044_p2",
+      "label": "나미 EB02-017 (프로모 · 기념판)",
+      "code": "EB02-017",
+      "cardId": "JP::EB02-017_p2",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260202091341-0.webp?size=m",
-      "apparelId": 751303,
-      "price": 113629,
-      "change": 22.6
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/OPC-TCG-2026-06-11-EB02-017-of.webp?size=m",
+      "apparelId": 838503,
+      "price": 5025,
+      "change": -22.6
     },
     {
-      "label": "시라호시 EB01-057",
-      "code": "EB01-057",
-      "cardId": "",
+      "label": "Edward.Newgate OP17-005 (망가)",
+      "code": "OP17-005",
+      "cardId": "JP::OP17-005_p2",
       "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20250301022214-0.webp?size=m",
-      "apparelId": 520532,
-      "price": 21840,
-      "change": 21.2
-    }
-  ],
-  "losers": [
-    {
-      "label": "Charlotte Linlin OP17-112 (망가)",
-      "code": "OP17-112",
-      "cardId": "JP::OP17-112_p2",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/7175c49c-a7bd-4273-8bbf-8b164893e858.webp?size=m",
-      "apparelId": 871068,
-      "price": 106796,
-      "change": -36.1
-    },
-    {
-      "label": "야마토 OP06-022 (패러렐)",
-      "code": "OP06-022",
-      "cardId": "JP::OP06-022_p1",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20231124035043-0.webp?size=m",
-      "apparelId": 158329,
-      "price": 8296,
-      "change": -30.1
-    },
-    {
-      "label": "몽키 D. 루피 OP13-001 (프로모)",
-      "code": "OP13-001",
-      "cardId": "",
-      "locale": "JP",
-      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/20260214025836-0.webp?size=m",
-      "apparelId": 763301,
-      "price": 4329,
-      "change": -26.7
+      "imageUrl": "https://cdn.snkrdunk.com/upload_bg_removed/ebd7f1ac-10e1-4874-9b0d-d60fbb4a20e7.webp?size=m",
+      "apparelId": 871065,
+      "price": 113125,
+      "change": -22.2
     }
   ]
 }
