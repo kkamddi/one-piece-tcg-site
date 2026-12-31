@@ -15,7 +15,7 @@
   ],
   "failures": [
     {
-      "key": "JP-365646",
+      "key": "JP-365647",
       "message": "card_region_not_found"
     },
     {
@@ -23,7 +23,7 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-365644",
+      "key": "JP-365646",
       "message": "card_region_not_found"
     },
     {
@@ -31,15 +31,11 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-365647",
+      "key": "JP-365644",
       "message": "card_region_not_found"
     },
     {
       "key": "JP-129612",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "JP-129611",
       "message": "card_region_not_found"
     },
     {
@@ -51,7 +47,7 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "EN-412560",
+      "key": "JP-129611",
       "message": "card_region_not_found"
     },
     {
@@ -59,11 +55,7 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-882457",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "JP-882456",
+      "key": "EN-412560",
       "message": "card_region_not_found"
     },
     {
@@ -71,7 +63,27 @@
       "message": "card_region_not_found"
     },
     {
+      "key": "JP-882456",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "JP-882457",
+      "message": "card_region_not_found"
+    },
+    {
       "key": "JP-882458",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "EN-309934",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "JP-129615",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "JP-129633",
       "message": "card_region_not_found"
     },
     {
@@ -87,18 +99,6 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-129615",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "EN-309934",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "JP-129633",
-      "message": "card_region_not_found"
-    },
-    {
       "key": "JP-818468",
       "message": "card_region_not_found"
     },
@@ -111,19 +111,11 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-365648",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "JP-365651",
-      "message": "card_region_not_found"
-    },
-    {
       "key": "JP-337742",
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-129613",
+      "key": "JP-365648",
       "message": "card_region_not_found"
     },
     {
@@ -131,11 +123,11 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-129617",
+      "key": "JP-365651",
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-129622",
+      "key": "JP-129617",
       "message": "card_region_not_found"
     },
     {
@@ -147,6 +139,14 @@
       "message": "card_region_not_found"
     },
     {
+      "key": "JP-129613",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "JP-129622",
+      "message": "card_region_not_found"
+    },
+    {
       "key": "JP-365652",
       "message": "card_region_not_found"
     },
@@ -155,23 +155,7 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "EN-221705",
-      "message": "HTTP_404"
-    },
-    {
-      "key": "EN-221704",
-      "message": "HTTP_404"
-    },
-    {
-      "key": "EN-221706",
-      "message": "HTTP_404"
-    },
-    {
       "key": "JP-949124",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "EN-940999",
       "message": "card_region_not_found"
     },
     {
@@ -179,19 +163,11 @@
       "message": "card_region_not_found"
     },
     {
+      "key": "EN-940999",
+      "message": "card_region_not_found"
+    },
+    {
       "key": "EN-940997",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "EN-941003",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "EN-941000",
-      "message": "card_region_not_found"
-    },
-    {
-      "key": "EN-941001",
       "message": "card_region_not_found"
     },
     {
@@ -199,11 +175,19 @@
       "message": "card_region_not_found"
     },
     {
-      "key": "EN-941004",
+      "key": "EN-941003",
       "message": "card_region_not_found"
     },
     {
-      "key": "JP-871044",
+      "key": "EN-941001",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "EN-941000",
+      "message": "card_region_not_found"
+    },
+    {
+      "key": "EN-941004",
       "message": "card_region_not_found"
     },
     {
@@ -211,8 +195,24 @@
       "message": "card_region_not_found"
     },
     {
+      "key": "EN-221704",
+      "message": "HTTP_404"
+    },
+    {
+      "key": "JP-871044",
+      "message": "card_region_not_found"
+    },
+    {
       "key": "EN-940996",
       "message": "card_region_not_found"
+    },
+    {
+      "key": "EN-221705",
+      "message": "HTTP_404"
+    },
+    {
+      "key": "EN-221706",
+      "message": "HTTP_404"
     },
     {
       "key": "EN-906384",
